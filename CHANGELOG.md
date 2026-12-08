@@ -2,6 +2,13 @@
 
 All notable package-facing changes are recorded here. The package follows semantic versioning once external publication is enabled; while `private: true` remains in effect, each release candidate must still maintain the current-version section.
 
+## 0.4.14 - 2026-12-08
+
+Paired Robotics release: `0.1.0-rc.53` (unchanged).
+
+- `Drawer`, `Modal` 같은 포커스를 가두는 창 안에서 `DatePicker`·`TimePicker` 같은 팝업이 열리자마자 닫히던 문제를 고쳤습니다. 팝업이 첫 포커스를 받는 순간 창이 포커스를 되돌려 가져가던 것이 원인이었습니다.
+- `DatePicker`에서 포커스가 없는 다른 날짜를 마우스로 눌러도 선택되지 않고 달력만 닫히던 문제는 0.4.13에서 함께 고쳐졌습니다.
+
 ## 0.4.13 - 2026-12-08
 
 Paired Robotics release: `0.1.0-rc.53` (unchanged).
