@@ -2,7 +2,9 @@
 
 All notable package-facing changes are recorded here. The package follows semantic versioning once external publication is enabled; while `private: true` remains in effect, each release candidate must still maintain the current-version section.
 
-## Unreleased
+## 0.4.13 - 2026-12-08
+
+Paired Robotics release: `0.1.0-rc.53` (unchanged).
 
 - `Input`, `PasswordInput`, `SearchField`의 포커스 표시를 테두리에 붙였습니다. 2px 간격 때문에 파란 테두리와 바깥 선이 두 줄로 보이던 문제를 고쳤습니다.
 
