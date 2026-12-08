@@ -66,14 +66,21 @@ export function DatePicker({ value, defaultValue, onChange, isDateDisabled, minD
         // of leaving an orphaned dialog behind. A null relatedTarget means the
         // window lost focus, which must not close the popup.
         if (!open) return;
-        if (!event.relatedTarget) return;
+        const nextTarget = event.relatedTarget;
+        if (!nextTarget) return;
+        const inside = (node) => !!node && (ref.current?.contains(node) || calendarRootRef.current?.contains(node));
+        // Moving focus between calendar days with the mouse blurs the previous
+        // day before the pressed day is focused. The focus destination is
+        // known now, so keep the popup open instead of waiting for a settled
+        // activeElement that does not exist yet during this focusout.
+        if (inside(nextTarget)) return;
         // Calendar can focus a child during the Portal commit before its host
-        // wrapper ref attaches. Check the settled activeElement after commit,
-        // rather than interpreting that transient ref gap as an outside blur.
+        // wrapper ref attaches. Re-check the destination after commit, and the
+        // settled activeElement, rather than treating that transient ref gap as
+        // an outside blur.
         queueMicrotask(() => {
           if (!expandedRef.current || !ref.current) return;
-          const nextTarget = ref.current.ownerDocument.activeElement;
-          if (ref.current.contains(nextTarget) || calendarRootRef.current?.contains(nextTarget)) return;
+          if (inside(nextTarget) || inside(ref.current.ownerDocument.activeElement)) return;
           setOpen(false);
         });
       }}
