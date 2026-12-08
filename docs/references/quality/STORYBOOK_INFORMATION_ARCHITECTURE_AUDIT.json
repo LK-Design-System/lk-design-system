@@ -71,7 +71,7 @@
     "describedPublicStories": 578,
     "reviewedPages": 203,
     "reviewedStories": 817,
-    "staleReviewedPages": 0,
+    "staleReviewedPages": 2,
     "recommendedVisibilityChanges": 0,
     "roles": {
       "foundation-reference": 20,
@@ -5406,7 +5406,7 @@
       "layer": "Core",
       "family": "Selection and Input",
       "importPath": "./stories/FormInput.stories.jsx",
-      "sourceSha256": "ae1d28c229ca53567f7b62f8db23bc862d10a7d8e44978db35af5e65c7a62b67",
+      "sourceSha256": "72553e6158f51e29348456e5c787396bc882f4b9b7076f9d2bc9e5b01229fdbc",
       "primaryOwner": "Input",
       "ownerComponents": [
         "Input"
@@ -5936,7 +5936,7 @@
       "layer": "Core",
       "family": "Selection and Input",
       "importPath": "./stories/FormSearchAutocomplete.stories.jsx",
-      "sourceSha256": "09a9ef1581e360b25b4aab1d88fa8cb18a19a51079eb71ee6aa21e7c5d1aceda",
+      "sourceSha256": "36c3c2620ef329a3382f9d54bdea7510d75e3317ddcd729c7a8cf184acd14a85",
       "primaryOwner": "SearchField",
       "ownerComponents": [
         "AutoComplete",

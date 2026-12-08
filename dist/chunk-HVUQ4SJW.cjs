@@ -1,7 +1,7 @@
 "use strict";Object.defineProperty(exports, "__esModule", {value: true}); function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; } function _nullishCoalesce(lhs, rhsFn) { if (lhs != null) { return lhs; } else { return rhsFn(); } }"use client";
 
 
-var _chunkATRJ42QJcjs = require('./chunk-ATRJ42QJ.cjs');
+var _chunkQRQADUKBcjs = require('./chunk-QRQADUKB.cjs');
 
 
 var _chunkJRU7C2LIcjs = require('./chunk-JRU7C2LI.cjs');
@@ -96,7 +96,7 @@ var DataCollectionPanel = _react2.default.forwardRef(function DataCollectionPane
             "data-slot": "toolbar",
             className: _chunkGWMGPLNWcjs.partClassName.call(void 0, classNames, "toolbar") || void 0,
             style: { minWidth: 0, ..._chunkGWMGPLNWcjs.partStyle.call(void 0, styles, "toolbar") },
-            children: /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkATRJ42QJcjs.DataToolbar, { ...toolbar, layout: _nullishCoalesce(toolbar.layout, () => ( resolvedLayout)), variant: "embedded" })
+            children: /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkQRQADUKBcjs.DataToolbar, { ...toolbar, layout: _nullishCoalesce(toolbar.layout, () => ( resolvedLayout)), variant: "embedded" })
           }
         ),
         /* @__PURE__ */ _jsxruntime.jsx.call(void 0,
@@ -154,4 +154,4 @@ var DataCollectionPanel = _react2.default.forwardRef(function DataCollectionPane
 
 
 exports.DataCollectionPanel = DataCollectionPanel;
-//# sourceMappingURL=chunk-GMZRPYW7.cjs.map
+//# sourceMappingURL=chunk-HVUQ4SJW.cjs.map

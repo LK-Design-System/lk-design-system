@@ -53,7 +53,7 @@
 | --- | --- |
 | 명시 규칙 1 | The reveal button is a real 32px icon button with a contextual name (비밀번호 보기 / 비밀번호 숨기기) and aria-controls; its icon describes the next action. A disabled field disables the trailing action as well. |
 | 명시 규칙 2 | Reference basis: Carbon Text input, GOV.UK Text input, GOV.UK Password input, WCAG 2.2 Identify Input Purpose. |
-| 명시 규칙 3 | The editable input keeps native focus and displays one 2px semantic outline, with a 2px offset, on its complete rounded frame, matching Input. This replaces the inner input outline and soft shadow, including invalid and read-only states; the error border remains visible. |
+| 명시 규칙 3 | The editable input keeps native focus and displays one 2px semantic outline, touching the border with a 0px offset, on its complete rounded frame, matching Input. This replaces the inner input outline and soft shadow, including invalid and read-only states; the error border remains visible. |
 | --caption1-line | {"fontSize":"12px","lineHeight":"16px","letterSpacing":"0.0252em"} |
 | --caption1-size | {"fontSize":"12px","lineHeight":"16px","letterSpacing":"0.0252em"} |
 

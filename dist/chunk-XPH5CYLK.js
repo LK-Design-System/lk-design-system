@@ -36,8 +36,8 @@ input.lk-searchfield::-webkit-search-results-decoration{-webkit-appearance:none;
 /* The bordered control owns the keyboard indicator; the input must not repeat
    tokens/focus.css's global !important ring. Clear keeps its own button ring. */
 input.lk-searchfield:focus-visible{outline:none!important}
-.lk-searchfield-control:has(input.lk-searchfield:focus-visible){outline:2px solid var(--color-semantic-focus-indicator);outline-offset:2px}
-@media(forced-colors:active){.lk-searchfield-control:has(input.lk-searchfield:focus){outline:2px solid Highlight;outline-offset:2px}}`;
+.lk-searchfield-control:has(input.lk-searchfield:focus-visible){outline:2px solid var(--color-semantic-focus-indicator);outline-offset:0}
+@media(forced-colors:active){.lk-searchfield-control:has(input.lk-searchfield:focus){outline:2px solid Highlight;outline-offset:0}}`;
     document.head.appendChild(el);
   }, []);
 }
@@ -249,4 +249,4 @@ var SearchField = React.forwardRef(function SearchField2({
 export {
   SearchField
 };
-//# sourceMappingURL=chunk-7XIRLAUM.js.map
+//# sourceMappingURL=chunk-XPH5CYLK.js.map
