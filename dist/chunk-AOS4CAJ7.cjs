@@ -69,11 +69,13 @@ function DatePicker({ value, defaultValue, onChange, isDateDisabled, minDate, ma
       onBlur: (event) => {
         _optionalChain([onBlur, 'optionalCall', _9 => _9(event)]);
         if (!open) return;
-        if (!event.relatedTarget) return;
+        const nextTarget = event.relatedTarget;
+        if (!nextTarget) return;
+        const inside = (node) => !!node && (_optionalChain([ref, 'access', _10 => _10.current, 'optionalAccess', _11 => _11.contains, 'call', _12 => _12(node)]) || _optionalChain([calendarRootRef, 'access', _13 => _13.current, 'optionalAccess', _14 => _14.contains, 'call', _15 => _15(node)]));
+        if (inside(nextTarget)) return;
         queueMicrotask(() => {
           if (!expandedRef.current || !ref.current) return;
-          const nextTarget = ref.current.ownerDocument.activeElement;
-          if (ref.current.contains(nextTarget) || _optionalChain([calendarRootRef, 'access', _10 => _10.current, 'optionalAccess', _11 => _11.contains, 'call', _12 => _12(nextTarget)])) return;
+          if (inside(nextTarget) || inside(ref.current.ownerDocument.activeElement)) return;
           setOpen(false);
         });
       },
@@ -104,4 +106,4 @@ function DatePicker({ value, defaultValue, onChange, isDateDisabled, minDate, ma
 
 
 exports.DatePicker = DatePicker;
-//# sourceMappingURL=chunk-ZC6YRZJI.cjs.map
+//# sourceMappingURL=chunk-AOS4CAJ7.cjs.map

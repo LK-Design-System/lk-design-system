@@ -69,11 +69,13 @@ function DatePicker({ value, defaultValue, onChange, isDateDisabled, minDate, ma
       onBlur: (event) => {
         onBlur?.(event);
         if (!open) return;
-        if (!event.relatedTarget) return;
+        const nextTarget = event.relatedTarget;
+        if (!nextTarget) return;
+        const inside = (node) => !!node && (ref.current?.contains(node) || calendarRootRef.current?.contains(node));
+        if (inside(nextTarget)) return;
         queueMicrotask(() => {
           if (!expandedRef.current || !ref.current) return;
-          const nextTarget = ref.current.ownerDocument.activeElement;
-          if (ref.current.contains(nextTarget) || calendarRootRef.current?.contains(nextTarget)) return;
+          if (inside(nextTarget) || inside(ref.current.ownerDocument.activeElement)) return;
           setOpen(false);
         });
       },
@@ -104,4 +106,4 @@ function DatePicker({ value, defaultValue, onChange, isDateDisabled, minDate, ma
 export {
   DatePicker
 };
-//# sourceMappingURL=chunk-KWMVSNXY.js.map
+//# sourceMappingURL=chunk-RDA46VEO.js.map
