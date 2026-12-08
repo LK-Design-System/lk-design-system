@@ -2,7 +2,7 @@
   "metricVersion": 2,
   "inputHashes": {
     "componentContentSha256": "a0267157109613024d182cf3444ff0b4ef3250eef3d3c388d6932e9de6e90ded",
-    "informationArchitectureAuditSha256": "da36f8d3a40669338024a6772555ea1b77734c2a2ae4d0e6f320d9820b0fbe3f"
+    "informationArchitectureAuditSha256": "6b9d1e77ffacf352444c603f431a59ac0dd23d3dc8e1a915ae58a1b425353534"
   },
   "observed": {
     "metricVersion": 2,
