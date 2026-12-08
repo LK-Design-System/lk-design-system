@@ -74,7 +74,7 @@ export const InputKeyboardFocusContract = {
         const native = getComputedStyle(input);
         if (doc.activeElement !== input || !input.matches(':focus-visible')
           || native.outlineStyle !== 'none' || outer.outlineStyle !== 'solid'
-          || outer.outlineWidth !== '2px' || outer.outlineOffset !== '2px'
+          || outer.outlineWidth !== '2px' || outer.outlineOffset !== '0px'
           || outer.boxShadow !== 'none') {
           throw new Error('Each enabled Input must keep native focus and one complete control-level keyboard indicator, including in a CSS layer.');
         }

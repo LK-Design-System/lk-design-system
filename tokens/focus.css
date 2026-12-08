@@ -61,13 +61,15 @@
 }
 
 /* Input and PasswordInput own one indicator around the complete rounded control, including
-   invalid and read-only fields. Keep both rules in this stylesheet so layered
+   invalid and read-only fields. The outline touches the 1px border (0px offset):
+   with a gap, the focus-colored border and the outline read as two rings.
+   Keep both rules in this stylesheet so layered
    consumers do not revive the native input's inner rectangular outline.
    Trailing actions remain separate focus targets with their own global ring. */
 .lk-input-control:has(> input.lk-input:focus-visible),
 .lk-password-input-control:has(> input[data-lds-focus-target]:focus-visible) {
   outline: 2px solid var(--color-semantic-focus-indicator) !important;
-  outline-offset: 2px !important;
+  outline-offset: 0 !important;
   box-shadow: none !important;
 }
 

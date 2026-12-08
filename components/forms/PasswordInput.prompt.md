@@ -23,4 +23,4 @@
 
 ## Common focus ownership
 
-The editable input keeps native focus and displays one 2px semantic outline, with a 2px offset, on its complete rounded frame, matching Input. This replaces the inner input outline and soft shadow, including invalid and read-only states; the error border remains visible. The reveal button retains its own indicator, without outlining the complete frame. Forced colors uses the system Highlight. See the [common focus contract](../../docs/ACCESSIBILITY_CONTRACTS.md#focus-policy).
+The editable input keeps native focus and displays one 2px semantic outline, touching the border with a 0px offset, on its complete rounded frame, matching Input. This replaces the inner input outline and soft shadow, including invalid and read-only states; the error border remains visible. The reveal button retains its own indicator, without outlining the complete frame. Forced colors uses the system Highlight. See the [common focus contract](../../docs/ACCESSIBILITY_CONTRACTS.md#focus-policy).
