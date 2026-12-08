@@ -6,7 +6,7 @@ All notable package-facing changes are recorded here. The package follows semant
 
 Paired Robotics release: `0.1.0-rc.53` (unchanged).
 
-- `Input`, `PasswordInput`, `SearchField`의 포커스 표시를 테두리에 붙였습니다. 2px 간격 때문에 파란 테두리와 바깥 선이 두 줄로 보이던 문제를 고쳤습니다.
+- `Input`, `PasswordInput`의 포커스 표시를 테두리에 붙였습니다. 2px 간격 때문에 파란 테두리와 바깥 선이 두 줄로 보이던 문제를 고쳤습니다.
 
 ## 0.4.12 - 2026-11-19
 

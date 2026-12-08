@@ -66,7 +66,7 @@
     "documents": [
       {
         "path": "docs/ACCESSIBILITY_CONTRACTS.md",
-        "sha256": "760fb24bb272acc2b5830e3fdd73bc7195f365ad325125f2b20b23ad1a53f4b9"
+        "sha256": "0c67336c3ed69fa8b28a2a674b4c7ded658460b802195e107cf8a472232b9718"
       },
       {
         "path": "docs/agent-skills/lds-ui/references/anti-patterns.md",
@@ -599,11 +599,11 @@
     },
     {
       "path": "policies/ACCESSIBILITY_CONTRACTS.md",
-      "sha256": "6befa1d343bec6a748f7437a33d908a937857ff6c60107c73fa35aad31a46fe2",
+      "sha256": "d013d3f7d4f585adbb92cf319f936147802dbd1c26acd4193899d7144ec5b1c2",
       "sources": [
         {
           "path": "docs/ACCESSIBILITY_CONTRACTS.md",
-          "sha256": "760fb24bb272acc2b5830e3fdd73bc7195f365ad325125f2b20b23ad1a53f4b9"
+          "sha256": "0c67336c3ed69fa8b28a2a674b4c7ded658460b802195e107cf8a472232b9718"
         }
       ]
     },

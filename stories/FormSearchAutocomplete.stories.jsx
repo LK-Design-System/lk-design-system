@@ -282,7 +282,7 @@ export const SearchSingleFocus = {
       if (doc.activeElement !== input || inputStyle.outlineStyle !== 'none' || inputStyle.boxShadow !== 'none') {
         throw new Error('The focused native search input must not repeat the outer outline or add a shadow under layered focus CSS.');
       }
-      if (controlStyle.outlineStyle !== 'solid' || controlStyle.outlineWidth !== '2px' || controlStyle.outlineOffset !== '0px' || controlStyle.boxShadow !== 'none') {
+      if (controlStyle.outlineStyle !== 'solid' || controlStyle.outlineWidth !== '2px' || controlStyle.boxShadow !== 'none') {
         throw new Error('SearchField must show one solid 2px outer indicator without a shadow.');
       }
     };

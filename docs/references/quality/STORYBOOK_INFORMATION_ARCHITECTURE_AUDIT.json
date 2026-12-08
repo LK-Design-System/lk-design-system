@@ -5936,7 +5936,7 @@
       "layer": "Core",
       "family": "Selection and Input",
       "importPath": "./stories/FormSearchAutocomplete.stories.jsx",
-      "sourceSha256": "36c3c2620ef329a3382f9d54bdea7510d75e3317ddcd729c7a8cf184acd14a85",
+      "sourceSha256": "09a9ef1581e360b25b4aab1d88fa8cb18a19a51079eb71ee6aa21e7c5d1aceda",
       "primaryOwner": "SearchField",
       "ownerComponents": [
         "AutoComplete",
@@ -5966,7 +5966,7 @@
       "reviewStatus": "reviewed",
       "reviewMethod": "source-ast+layer-human-review",
       "reviewedAt": "2026-12-08",
-      "reviewedSourceSha256": "36c3c2620ef329a3382f9d54bdea7510d75e3317ddcd729c7a8cf184acd14a85",
+      "reviewedSourceSha256": "09a9ef1581e360b25b4aab1d88fa8cb18a19a51079eb71ee6aa21e7c5d1aceda",
       "stories": [
         {
           "id": "lds-core-components-selection-and-input-search-and-autocomplete--search-and-autocomplete",
@@ -6209,7 +6209,7 @@
           "reviewNote": "2026-08-02 ownership, role, visibility, and contract scope review complete."
         }
       ],
-      "reviewNote": "Opted this page into autodocs so its decision guide moves off the Canvas and into a Docs tab. The only source change is `tags: ['autodocs']` on the meta; stories, story names, roles and visibility are untouched. Reviewed in the running dev server: the Canvas now opens on the component itself instead of several thousand pixels of prose, and a 2026-07-26 dedup re-review confirms the Docs tab renders title, page description, and the decision guide only; story specimens and Controls remain on Canvas.\n2026-10-10 scoped9-page/10-story delta review: Reviewed single search focus purpose and layered focus treatment against unchanged Docs/Canvas evidence. Exact source69e9fd8e; official Pages38029499748; prior unchanged8 Docs/9 specimens and21 primary-description sentences reused. Existing owner/disposition/roles/visibility retained.\n2026-10-13 owner-delegated agent source/IA review: The four search input choices retain their existing family; the public single-focus example has a separate purpose. Existing owner/disposition/visibility retained. This records source/role/description review, not direct human visual approval, H3, full accessibility or package qualification. Browser observations and limits: docs/working/compass-r8/README.md.\n2026-12-08 owner-requested agent source/IA review: the only source delta is the layered-focus play assertion, which now expects the 0px field outline offset (single ring against the border). Stories, names, roles, visibility, owner and disposition are unchanged. This records source/role review, not direct human visual approval."
+      "reviewNote": "Opted this page into autodocs so its decision guide moves off the Canvas and into a Docs tab. The only source change is `tags: ['autodocs']` on the meta; stories, story names, roles and visibility are untouched. Reviewed in the running dev server: the Canvas now opens on the component itself instead of several thousand pixels of prose, and a 2026-07-26 dedup re-review confirms the Docs tab renders title, page description, and the decision guide only; story specimens and Controls remain on Canvas.\n2026-10-10 scoped9-page/10-story delta review: Reviewed single search focus purpose and layered focus treatment against unchanged Docs/Canvas evidence. Exact source69e9fd8e; official Pages38029499748; prior unchanged8 Docs/9 specimens and21 primary-description sentences reused. Existing owner/disposition/roles/visibility retained.\n2026-10-13 owner-delegated agent source/IA review: The four search input choices retain their existing family; the public single-focus example has a separate purpose. Existing owner/disposition/visibility retained. This records source/role/description review, not direct human visual approval, H3, full accessibility or package qualification. Browser observations and limits: docs/working/compass-r8/README.md.\n2026-12-08 owner-requested agent source/IA review: the only source delta is the layered-focus play assertion, which now expects the 0px field outline offset (single ring against the border). Search and Autocomplete keeps its original width-only assertion; its inset ring was already single. Stories, names, roles, visibility, owner and disposition are unchanged. This records source/role review, not direct human visual approval."
     },
     {
       "title": "LDS Core/Components/Selection and Input/Segmented Control",
