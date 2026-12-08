@@ -1,11 +1,11 @@
 "use strict";Object.defineProperty(exports, "__esModule", {value: true});"use client";
 
 
-var _chunk3SZRX5PNcjs = require('../../chunk-3SZRX5PN.cjs');
-require('../../chunk-SDTQJAYW.cjs');
+var _chunkSJKUYW6Hcjs = require('../../chunk-SJKUYW6H.cjs');
+require('../../chunk-UOICDAOO.cjs');
 require('../../chunk-4WXZPYJG.cjs');
 require('../../chunk-V2N47AGD.cjs');
 
 
-exports.CommandPalette = _chunk3SZRX5PNcjs.CommandPalette;
+exports.CommandPalette = _chunkSJKUYW6Hcjs.CommandPalette;
 //# sourceMappingURL=CommandPalette.cjs.map

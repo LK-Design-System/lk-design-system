@@ -204,11 +204,31 @@ export function useDialogFocus({
       }
     };
 
+    // A nested overlay (a DatePicker calendar, a Select list) renders in its own
+    // portal outside this dialog. Its content can take focus in a layout effect
+    // of the same commit, before that portal's ref registers it as our
+    // descendant and before its layer becomes topmost. Decide after the commit
+    // settles, so a nested overlay's first focus is not pulled back here.
+    const insideDescendantOverlay = (target) => {
+      const root = optionsRef.current.portalRef?.current;
+      if (!root) return false;
+      for (let node = target; node; node = node.parentNode) {
+        if (isDescendantOverlayPortal(node, root)) return true;
+      }
+      return false;
+    };
+
     const onFocusIn = (event) => {
       const currentDialog = dialogRef.current;
-      if (isTopmost() && currentDialog && !currentDialog.contains(event.target)) {
-        focusDialogStart(currentDialog, optionsRef.current.initialFocusRef);
-      }
+      if (!isTopmost() || !currentDialog || currentDialog.contains(event.target)) return;
+      const target = event.target;
+      queueMicrotask(() => {
+        const settledDialog = dialogRef.current;
+        if (!settledDialog || !isTopmost()) return;
+        if (ownerDocument.activeElement !== target) return;
+        if (settledDialog.contains(target) || insideDescendantOverlay(target)) return;
+        focusDialogStart(settledDialog, optionsRef.current.initialFocusRef);
+      });
     };
 
     ownerDocument.addEventListener('keydown', onKeyDown);
