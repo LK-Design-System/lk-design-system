@@ -2,6 +2,10 @@
 
 All notable package-facing changes are recorded here. The package follows semantic versioning once external publication is enabled; while `private: true` remains in effect, each release candidate must still maintain the current-version section.
 
+## Unreleased
+
+- 접힌 `UserMenu`(`collapsed`) 버튼을 아바타와 같은 30px 원으로 바꿨습니다. 전에는 위아래 6px 여백이 있는 둥근 네모(30×42)라, 메뉴를 열면 동그란 아바타 뒤에 네모난 선택 바탕이 보였습니다. 펼친 상태는 그대로입니다.
+
 ## 0.4.18 - 2026-12-09
 
 Paired Robotics release: `0.1.0-rc.53` (unchanged).
