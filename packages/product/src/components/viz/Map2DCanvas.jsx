@@ -20,6 +20,7 @@ export function Map2DCanvas({
   maxZoom = 8,
   grid = true,
   controls = true,
+  controlSize = 'sm',
   panEnabled = true,
   wheelZoom = true,
   keyboard = true,
@@ -107,6 +108,7 @@ export function Map2DCanvas({
     <ViewerToolbar
       orientation="vertical"
       appearance={appearance === 'dark' ? 'on-dark' : 'minimal'}
+      size={controlSize}
       label="지도 보기"
       data-lk-viewport-control=""
     >

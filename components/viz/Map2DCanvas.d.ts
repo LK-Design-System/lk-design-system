@@ -32,6 +32,8 @@ export interface Map2DCanvasProps extends Omit<React.HTMLAttributes<HTMLDivEleme
   grid?: boolean;
   /** 줌 컨트롤 + 배율 표시. @default true */
   controls?: boolean;
+  /** 기본 줌 컨트롤 크기. sm 28px(데스크톱), md 40px(터치 화면). @default "sm" */
+  controlSize?: 'sm' | 'md';
   /** 드래그 팬 사용 여부. false이면 터치 스크롤을 차단하지 않습니다. @default true */
   panEnabled?: boolean;
   /** 포인터 위치를 기준으로 한 wheel/trackpad zoom. @default true */

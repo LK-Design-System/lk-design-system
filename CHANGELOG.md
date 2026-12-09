@@ -2,6 +2,10 @@
 
 All notable package-facing changes are recorded here. The package follows semantic versioning once external publication is enabled; while `private: true` remains in effect, each release candidate must still maintain the current-version section.
 
+## Unreleased
+
+- `ViewerToolbar`에 `size`(`sm` 28px 기본, `md` 40px)를, `Map2DCanvas`에 `controlSize`를 추가했습니다. 확대·축소·보기 초기화 버튼이 28px로 고정돼 폰에서 손가락으로 누르기 작았습니다. 기본값은 그대로라 기존 화면은 바뀌지 않습니다.
+
 ## 0.4.20 - 2026-12-09
 
 Paired Robotics release: `0.1.0-rc.53` (unchanged).

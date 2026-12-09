@@ -10,6 +10,11 @@ export interface ViewerToolbarProps extends React.HTMLAttributes<HTMLDivElement>
    * @default "minimal"
    */
   appearance?: 'minimal' | 'on-dark' | 'surface';
+  /**
+   * 버튼 정사각 크기. sm: 28px 데스크톱 밀집 컨트롤. md: 40px 터치 컨트롤.
+   * @default "sm"
+   */
+  size?: 'sm' | 'md';
   /** toolbar 접근성 라벨. @default "뷰어 컨트롤" */
   label?: string;
   children?: React.ReactNode;

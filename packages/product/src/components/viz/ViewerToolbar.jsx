@@ -5,6 +5,10 @@ import { Toolbar } from '../navigation/Toolbar.jsx';
 import { VIEWER_OVERLAY_SURFACE } from './_viewerOverlaySurface.js';
 
 const ViewerToolbarAppearanceContext = React.createContext('minimal');
+// Button square size. sm keeps the dense 28px desktop control; md is the 40px
+// touch-sized control (LDS IconButton md) for phones and tablets.
+const TOOLBAR_BUTTON_SIZES = { sm: 28, md: 40 };
+const ViewerToolbarSizeContext = React.createContext('sm');
 
 const TOOLBAR_APPEARANCES = {
   surface: {
@@ -46,6 +50,7 @@ export function ViewerToolbar({
   children,
   orientation = 'vertical',
   appearance = 'minimal',
+  size = 'sm',
   label = '뷰어 컨트롤',
   style,
   onKeyDown,
@@ -53,7 +58,9 @@ export function ViewerToolbar({
   ...rootProps
 }) {
   const resolvedAppearance = TOOLBAR_APPEARANCES[appearance] ? appearance : 'minimal';
+  const resolvedSize = TOOLBAR_BUTTON_SIZES[size] ? size : 'sm';
   return (
+    <ViewerToolbarSizeContext.Provider value={resolvedSize}>
     <ViewerToolbarAppearanceContext.Provider value={resolvedAppearance}>
       <Toolbar
         {...rootProps}
@@ -61,6 +68,7 @@ export function ViewerToolbar({
         orientation={orientation}
         itemSelector="[data-lk-viewer-toolbar-item]"
         data-viewer-toolbar-appearance={resolvedAppearance}
+        data-viewer-toolbar-size={resolvedSize}
         stopNavigationPropagation
         onKeyDown={onKeyDown}
         onFocusCapture={onFocusCapture}
@@ -78,6 +86,7 @@ export function ViewerToolbar({
         {children}
       </Toolbar>
     </ViewerToolbarAppearanceContext.Provider>
+    </ViewerToolbarSizeContext.Provider>
   );
 }
 
@@ -100,6 +109,7 @@ export function ViewerToolbarButton({
   onMouseLeave,
   ...buttonProps
 }) {
+  const buttonSize = TOOLBAR_BUTTON_SIZES[React.useContext(ViewerToolbarSizeContext)] ?? TOOLBAR_BUTTON_SIZES.sm;
   const inferredToggle = pressed !== undefined || active !== undefined;
   const resolvedKind = kind ?? (inferredToggle ? 'toggle' : 'command');
   const commonProps = {
@@ -108,7 +118,7 @@ export function ViewerToolbarButton({
     disabled,
     label,
     title: label,
-    size: 28,
+    size: buttonSize,
     tabIndex: tabIndex ?? 0,
     'data-lk-viewer-toolbar-item': '',
     'data-lk-toolbar-key': buttonProps['data-lk-toolbar-key'] ?? label,
@@ -116,7 +126,7 @@ export function ViewerToolbarButton({
     onClick,
     onMouseEnter,
     onMouseLeave,
-    style: { flex: '0 0 auto', width: 28, height: 28, padding: 0, ...style },
+    style: { flex: '0 0 auto', width: buttonSize, height: buttonSize, padding: 0, ...style },
   };
   const icon = (
     <span aria-hidden="true" style={{ width: 16, height: 16, display: 'inline-grid', placeItems: 'center', flex: '0 0 auto' }}>
