@@ -89,6 +89,13 @@
   box-shadow: none !important;
 }
 
+/* Input turns its own 1px border to the focus color, so border and outline read as one
+   line. These triggers keep the resting gray border under keyboard focus, which showed
+   as a gray line inside the blue ring. Match Input; an invalid field keeps its red border. */
+:where([data-lds-field-focus]):not([aria-invalid="true"]):focus-visible {
+  border-color: var(--component-input-border-color-focus) !important;
+}
+
 @media (forced-colors: active) {
   .lk-input-control:has(> input.lk-input:focus-visible),
   .lk-password-input-control:has(> input[data-lds-focus-target]:focus-visible),

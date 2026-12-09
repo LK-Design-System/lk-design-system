@@ -27,4 +27,8 @@ for (const file of ['tokens/focus.css', 'packages/core/tokens/focus.css']) test(
   assert.match(rule[1], /box-shadow: none !important/);
   assert.ok(css.indexOf(rule[0]) > css.indexOf(':focus-visible {'), 'comes after the global ring so it wins');
   assert.match(css, /@media \(forced-colors: active\)[^@]*:where\(\[data-lds-field-focus\]\):focus-visible/);
+  // Input처럼 테두리도 포커스 색으로 바꿔 회색 선이 링 안에 남지 않게 한다. 오류 칸은 빨간 테두리를 둔다.
+  const border = css.match(/:where\(\[data-lds-field-focus\]\):not\(\[aria-invalid="true"\]\):focus-visible \{([^}]*)\}/);
+  assert.ok(border, 'field focus border rule exists');
+  assert.match(border[1], /border-color: var\(--component-input-border-color-focus\) !important/);
 });
