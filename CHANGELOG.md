@@ -6,6 +6,7 @@ All notable package-facing changes are recorded here. The package follows semant
 
 - `ViewerToolbar`에 `size`(`sm` 28px 기본, `md` 40px)를, `Map2DCanvas`에 `controlSize`를 추가했습니다. 확대·축소·보기 초기화 버튼이 28px로 고정돼 폰에서 손가락으로 누르기 작았습니다. 기본값은 그대로라 기존 화면은 바뀌지 않습니다.
 - `BottomNav` 글자를 11px(`--caption2-size`)에서 12px(`--caption1-size`)로 키웠습니다. 선택된 탭은 주 색 글자와 아이콘 뒤 알약 바탕(`--color-semantic-primary-surface-normal`)으로 보입니다. 전에는 굵기만 달라 지금 탭이 잘 안 보였습니다.
+- `DatePicker` 칸이 감싸는 틀의 폭을 따르게 했습니다. 전에는 `full`이 없으면 칸이 200px로 고정돼, `DataToolbar` 필터 창처럼 부모가 틀을 늘려도 `Select`와 달리 칸만 짧게 남았습니다. 혼자 놓였을 때 모양(최소 200px)은 그대로입니다.
 
 ## 0.4.20 - 2026-12-09
 
