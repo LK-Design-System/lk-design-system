@@ -3,7 +3,8 @@ import React from 'react';
 /**
  * LK ROBOTICS — BottomNav
  * Mobile bottom tab bar: an even row of icon + label tabs on white with a
- * hairline top. The active tab takes the signal ink. Pass `items` as
+ * hairline top. The active tab takes the primary ink and a pill behind its
+ * icon (Material 3 style), so the current tab reads at a glance. Pass `items` as
  * `{ value, label, icon }` (icon is a node, e.g. <Icon name="home" />).
  * Controlled (`value`) or uncontrolled (`defaultValue`).
  */
@@ -20,15 +21,15 @@ export function BottomNav({ items = [], value, defaultValue, onChange, renderLin
         const accessibleLabel = o.ariaLabel || (typeof o.label === 'string' ? o.label : undefined);
         const content = (
           <React.Fragment>
-            {o.icon != null && <span aria-hidden="true" style={{ display: 'inline-flex', flexShrink: 0 }}>{o.icon}</span>}
-            <span style={{ width: '100%', minWidth: 0, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', fontFamily: 'var(--font-sans)', fontSize: 'var(--caption2-size)', fontWeight: active ? 'var(--fw-bold)' : 'var(--fw-medium)', letterSpacing: 0 }}>{o.label}</span>
+            {o.icon != null && <span aria-hidden="true" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, padding: '4px 16px', borderRadius: 'var(--radius-pill)', background: active ? 'var(--color-semantic-primary-surface-normal)' : 'transparent', transition: 'background var(--dur-fast) var(--ease-out)' }}>{o.icon}</span>}
+            <span style={{ width: '100%', minWidth: 0, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', fontFamily: 'var(--font-sans)', fontSize: 'var(--caption1-size)', fontWeight: active ? 'var(--fw-bold)' : 'var(--fw-medium)', letterSpacing: 0 }}>{o.label}</span>
           </React.Fragment>
         );
         const itemStyle = {
           flex: '1 1 0', minWidth: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 4,
-          padding: '9px 4px', minHeight: 58, boxSizing: 'border-box', border: 'none', background: 'transparent',
+          padding: '6px 4px', minHeight: 58, boxSizing: 'border-box', border: 'none', background: 'transparent',
           cursor: disabled ? 'not-allowed' : 'pointer', opacity: disabled ? 0.45 : 1, textDecoration: 'none', textAlign: 'center',
-          color: active ? 'var(--color-semantic-label-normal)' : 'var(--color-semantic-label-alternative)',
+          color: active ? 'var(--color-semantic-primary-ink)' : 'var(--color-semantic-label-alternative)',
           transition: 'color var(--dur-fast) var(--ease-out)',
         };
         const activate = (event) => {
