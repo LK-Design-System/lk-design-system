@@ -2,6 +2,13 @@
 
 All notable package-facing changes are recorded here. The package follows semantic versioning once external publication is enabled; while `private: true` remains in effect, each release candidate must still maintain the current-version section.
 
+## 0.4.18 - 2026-12-09
+
+Paired Robotics release: `0.1.0-rc.53` (unchanged).
+
+- `Select` 같은 고정 위치 목록이 아래 자리가 모자라 위로 뒤집혀 열릴 때, 목록을 트리거 바로 위에 붙입니다. 0.4.17까지는 위쪽 자리를 목록 내용 높이로 잡아, 목록이 자기 최대 높이(`Select` 260px)로 짧게 그려지면 그 차이만큼 트리거에서 떨어져 화면 위쪽에 떴습니다. 뒤집을지는 전처럼 내용 높이로 정합니다.
+- `IconButton`의 `plain`은 누를 수 없을 때도 바탕과 테두리를 채우지 않고 아이콘만 흐리게 합니다. 0.4.17까지는 회색 바탕과 테두리가 생겨, 도구 줄 아이콘 사이에 상자가 보였습니다. 다른 `variant`는 그대로입니다.
+
 ## 0.4.17 - 2026-12-09
 
 Paired Robotics release: `0.1.0-rc.53` (unchanged).
