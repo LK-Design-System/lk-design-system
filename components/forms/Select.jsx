@@ -577,7 +577,9 @@ export const Select = React.forwardRef(function Select({
               ...(withinPortal
                 ? { position: 'fixed', top: dropdownPosition.y ?? -9999, left: dropdownPosition.x ?? -9999, right: 'auto', bottom: 'auto', translate: 'none' }
                 : inlineFloatingStyle({ placement: dropdownPosition.placement, align, offset, shiftX: dropdownPosition.shiftX, shiftY: dropdownPosition.shiftY })),
-              width: withinPortal ? triggerRef.current?.getBoundingClientRect().width : undefined,
+              // Portal or inline, the list is as wide as the field. Inline, the positioned control is the containing block.
+              width: withinPortal ? triggerRef.current?.getBoundingClientRect().width : '100%',
+              boxSizing: 'border-box',
               opacity: withinPortal && (dropdownPosition.x == null || dropdownPosition.y == null) ? 0 : 1,
               pointerEvents: withinPortal && (dropdownPosition.x == null || dropdownPosition.y == null) ? 'none' : 'auto',
               zIndex: overlayLayer.zIndex,
