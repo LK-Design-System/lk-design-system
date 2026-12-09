@@ -87,7 +87,7 @@
     "tokens": {
       "fileCount": 2,
       "bytes": 19429,
-      "sha256": "88798a5adf8e7e397da7e1dad5c3b7f1b83e9c438fd5e19647165da06c253688"
+      "sha256": "542c9bcde67a5bb7887f0eb53e35f0fed6b669325734944d70f06cfd4005426d"
     },
     "assets": {
       "fileCount": 22,
@@ -138,7 +138,7 @@
     },
     {
       "path": "adoption-workflow.md",
-      "sha256": "1a2d8feae3f0bde4a1a2afd0626608f2a6a5670ed17ccc651664d932f08c5d1b",
+      "sha256": "d71e9a8ec72208c9303e8543cdc979f199a8b162e79f4e90fe33efc68ddfda1d",
       "sources": [
         {
           "path": "docs/LDS_UI_ADOPTION_WORKFLOW.md",
@@ -158,7 +158,7 @@
     },
     {
       "path": "llms.txt",
-      "sha256": "8e39f0e7f3508226fc4f3620d1e5006e9cd68c19a706d48a4c0884162900bc84",
+      "sha256": "8011d00715457bf8f179c19e82178a7a37591b312a28706c51251dd8c7006c23",
       "sources": [
         {
           "path": "docs/LDS_UI_ADOPTION_WORKFLOW.md",

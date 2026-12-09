@@ -268,8 +268,8 @@
         "height": 860
       },
       "reducedMotion": "no-preference",
-      "bytes": 61644,
-      "sha256": "3ce4a642e9627a1ee37a45fb6c3c7ae3f0c1f471f87f57aa3c20e700e0788c02"
+      "bytes": 61696,
+      "sha256": "7ec1a3ab773190a491e9ad10f11fdc510b44a514dc10ae66c5d11a6491609d7d"
     },
     {
       "name": "wds-menu-patterns-dark",
@@ -294,8 +294,8 @@
         "height": 960
       },
       "reducedMotion": "no-preference",
-      "bytes": 80746,
-      "sha256": "c488b908699fb7d13bb5b9ae7f192988fcbccf1b9d03b68b421af77b17cd9e33"
+      "bytes": 80762,
+      "sha256": "adab6711aa8d4d26d6644c6d5cd1793477e336fb92b116e849ab1d1b805cb127"
     },
     {
       "name": "wds-loading-states",
@@ -356,8 +356,8 @@
         "height": 520
       },
       "reducedMotion": "no-preference",
-      "bytes": 70997,
-      "sha256": "407afbea3b2839abccbe6d7e13e5910b3fe0495859f05086481da7dc6b596e20"
+      "bytes": 70593,
+      "sha256": "d911be716b34bf24696dca3a9cb31e70e60e393399e5e48da9ce420141dd416a"
     },
     {
       "name": "product-file-upload-queue",
@@ -416,8 +416,8 @@
         "height": 620
       },
       "reducedMotion": "no-preference",
-      "bytes": 12951,
-      "sha256": "f69f15493f8656056e05deaac7790abf4019ae31816fb5a1846f5e489a071599"
+      "bytes": 13307,
+      "sha256": "fd9f98c80cea1e48b303df222ecb1be00f79fb3ac790ff8e572bb3d083edc933"
     },
     {
       "name": "product-sidenav-docked-collapsed-dark",
@@ -430,8 +430,8 @@
         "height": 620
       },
       "reducedMotion": "no-preference",
-      "bytes": 13068,
-      "sha256": "1f24f06bbb57322f8a30da85b4c71115339a5bc54e882f94f19647b4b5c90bec"
+      "bytes": 13392,
+      "sha256": "7609c9d557bf8a8e39a2f2c7e36f0212c2d09fa1608401f389b457c8d8e03ca8"
     },
     {
       "name": "product-sidenav-docked-collapsed-narrow",
@@ -442,8 +442,8 @@
         "height": 620
       },
       "reducedMotion": "no-preference",
-      "bytes": 11658,
-      "sha256": "95400cb41bcae00f3d062c0c0df23cf89bd58ef63de5cc662118e909513e856a"
+      "bytes": 11984,
+      "sha256": "175e9301345b61e7cf6c65e6cfbe9e7f7deb76a602fafc51e05c544630ff5fd3"
     },
     {
       "name": "product-sidenav-docked-reduced-motion",
@@ -454,8 +454,8 @@
         "height": 620
       },
       "reducedMotion": "reduce",
-      "bytes": 12951,
-      "sha256": "f69f15493f8656056e05deaac7790abf4019ae31816fb5a1846f5e489a071599"
+      "bytes": 13307,
+      "sha256": "fd9f98c80cea1e48b303df222ecb1be00f79fb3ac790ff8e572bb3d083edc933"
     },
     {
       "name": "product-dashboard-shell-normal",

@@ -96,7 +96,7 @@ function UserMenu({ name, detail, src, status, items = [], collapsed = false, vi
         title: collapsed && typeof name === "string" ? name : void 0,
         onClick: toggleMenu,
         onKeyDown: handleTriggerKeyDown,
-        style: { display: "flex", alignItems: "center", justifyContent: collapsed ? "center" : "flex-start", gap: "var(--space-2-5)", width: "100%", padding: collapsed ? "6px 0" : "6px 8px", boxSizing: "border-box", border: "none", borderRadius: "var(--radius-lg)", cursor: "pointer", textAlign: "left", fontFamily: "var(--font-sans)", background: open ? "var(--component-user-menu-open-surface, var(--color-semantic-primary-surface-normal))" : "transparent", transition: "background var(--dur-fast) var(--ease-out)" },
+        style: { display: "flex", alignItems: "center", justifyContent: collapsed ? "center" : "flex-start", gap: "var(--space-2-5)", width: collapsed ? 30 : "100%", height: collapsed ? 30 : void 0, alignSelf: collapsed ? "center" : void 0, padding: collapsed ? 0 : "6px 8px", boxSizing: "border-box", border: "none", borderRadius: collapsed ? "var(--radius-pill)" : "var(--radius-lg)", cursor: "pointer", textAlign: "left", fontFamily: "var(--font-sans)", background: open ? "var(--component-user-menu-open-surface, var(--color-semantic-primary-surface-normal))" : "transparent", transition: "background var(--dur-fast) var(--ease-out)" },
         children: [
           /* @__PURE__ */ jsx(Avatar, { name: typeof name === "string" ? name : void 0, src, status, size: 30, style: { flexShrink: 0 } }),
           !collapsed && /* @__PURE__ */ jsxs("span", { style: { flex: 1, minWidth: 0, display: "flex", flexDirection: "column", gap: "var(--space-0-5)" }, children: [
@@ -113,4 +113,4 @@ function UserMenu({ name, detail, src, status, items = [], collapsed = false, vi
 export {
   UserMenu
 };
-//# sourceMappingURL=chunk-N63EVE4E.js.map
+//# sourceMappingURL=chunk-QKKH4APY.js.map

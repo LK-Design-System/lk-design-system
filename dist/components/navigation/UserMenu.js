@@ -1,7 +1,7 @@
 "use client";
 import {
   UserMenu
-} from "../../chunk-N63EVE4E.js";
+} from "../../chunk-QKKH4APY.js";
 import "../../chunk-X7J7UK5X.js";
 import "../../chunk-DK5SDZ52.js";
 import "../../chunk-VLOLXLHI.js";
