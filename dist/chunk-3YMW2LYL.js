@@ -153,9 +153,9 @@ function Sheet({
             },
             children: [
               /* @__PURE__ */ jsx("div", { style: { display: "flex", justifyContent: "center", paddingTop: "var(--space-2-5)" }, children: /* @__PURE__ */ jsx("span", { style: { width: 40, height: 4, borderRadius: "var(--radius-pill)", background: "var(--color-semantic-interaction-inactive)" } }) }),
-              title != null && /* @__PURE__ */ jsx("div", { id: titleId, style: { padding: "14px 22px 4px", fontSize: "var(--headline1-size)", fontWeight: "var(--fw-extra)", letterSpacing: 0, color: "var(--color-semantic-label-normal)" }, children: title }),
-              /* @__PURE__ */ jsx("div", { className: "lk-scroll-surface", "data-scrollbar": "auto", "data-scroll-gutter": "stable", style: { flex: 1, padding: "14px 22px", overflow: "auto", scrollbarGutter: "stable", fontSize: "var(--body2-size)", lineHeight: 1.7, color: "var(--color-semantic-label-neutral)", wordBreak: "keep-all" }, children }),
-              footer != null && /* @__PURE__ */ jsx("div", { style: { padding: "14px 22px 22px", display: "flex", justifyContent: "flex-end", gap: "var(--space-2)" }, children: footer })
+              title != null && /* @__PURE__ */ jsx("div", { id: titleId, style: { padding: "14px var(--space-4) 4px", fontSize: "var(--headline1-size)", fontWeight: "var(--fw-extra)", letterSpacing: 0, color: "var(--color-semantic-label-normal)" }, children: title }),
+              /* @__PURE__ */ jsx("div", { className: "lk-scroll-surface", "data-scrollbar": "auto", "data-scroll-gutter": "stable", style: { flex: 1, padding: "14px var(--space-4)", overflow: "auto", scrollbarGutter: "stable", fontSize: "var(--body2-size)", lineHeight: 1.7, color: "var(--color-semantic-label-neutral)", wordBreak: "keep-all" }, children }),
+              footer != null && /* @__PURE__ */ jsx("div", { style: { padding: "14px var(--space-4) 22px", display: "flex", justifyContent: "flex-end", gap: "var(--space-2)" }, children: footer })
             ]
           }
         )
@@ -167,4 +167,4 @@ function Sheet({
 export {
   Sheet
 };
-//# sourceMappingURL=chunk-MJRKKEWO.js.map
+//# sourceMappingURL=chunk-3YMW2LYL.js.map
