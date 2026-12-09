@@ -128,6 +128,7 @@ const [col, setCol] = React.useState(false);
 - `--label2-size`
 - `--radius-8`
 - `--radius-lg`
+- `--radius-pill`
 - `--shadow-md`
 - `--space-0-5`
 - `--space-2-5`
