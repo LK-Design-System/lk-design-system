@@ -3,7 +3,7 @@
   "kind": "lds-package-documentation",
   "package": {
     "name": "@lk-design-system/lds-theme",
-    "version": "0.4.19",
+    "version": "0.4.20",
     "layer": "theme"
   },
   "adoption": {
@@ -51,7 +51,7 @@
   },
   "source": {
     "repository": "LK-Design-System/lk-design-system",
-    "ref": "lds-v0.4.19",
+    "ref": "lds-v0.4.20",
     "documents": [
       {
         "path": "docs/foundations/color.md",
@@ -107,7 +107,7 @@
     "tokens": {
       "fileCount": 9,
       "bytes": 122219,
-      "sha256": "83d428c2e4a569bc4a983f0d6372fddc094b70bab71cbf5e64e915ff65779e7b"
+      "sha256": "8b0392a12fedb1064f6ab95227d9d2442544590177803604cbafba5490c721fb"
     },
     "assets": {
       "fileCount": 69,
@@ -158,7 +158,7 @@
     },
     {
       "path": "adoption-workflow.md",
-      "sha256": "79a7b5f20f64d916eef3071d50ce2b9373fbe29a8e96bcd44e2b84ac6c99eebe",
+      "sha256": "640e7860af3da2b28398ecf53471c4ae0df852e5162d8e1152d6d4a731a5882d",
       "sources": [
         {
           "path": "docs/LDS_UI_ADOPTION_WORKFLOW.md",
@@ -228,7 +228,7 @@
     },
     {
       "path": "llms.txt",
-      "sha256": "d08354f94a1f89d2b71f3ae0fad7f3a519dddcd8176c0978e28a7a5ae871bd3a",
+      "sha256": "df28d46e75f19cb648cc0deae0455411ac79c5d618a419ba6b3e31a51d63dbb4",
       "sources": [
         {
           "path": "docs/LDS_UI_ADOPTION_WORKFLOW.md",

@@ -229,7 +229,8 @@
     "--radius-pill",
     "--shadow-xl",
     "--space-2",
-    "--space-2-5"
+    "--space-2-5",
+    "--space-4"
   ],
   "apiLinks": [],
   "migration": [],

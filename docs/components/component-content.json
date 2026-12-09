@@ -29652,6 +29652,7 @@
         "--space-2-5",
         "--radius-pill",
         "--color-semantic-interaction-inactive",
+        "--space-4",
         "--headline1-size",
         "--fw-extra",
         "--color-semantic-label-normal",
@@ -79905,7 +79906,8 @@
         "--radius-pill",
         "--shadow-xl",
         "--space-2",
-        "--space-2-5"
+        "--space-2-5",
+        "--space-4"
       ],
       "apiLinks": [
         "components/overlay/Sheet.jsx",

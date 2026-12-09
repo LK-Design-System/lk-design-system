@@ -2,7 +2,9 @@
 
 All notable package-facing changes are recorded here. The package follows semantic versioning once external publication is enabled; while `private: true` remains in effect, each release candidate must still maintain the current-version section.
 
-## Unreleased
+## 0.4.20 - 2026-12-09
+
+Paired Robotics release: `0.1.0-rc.53` (unchanged).
 
 - `Sheet`의 제목·본문·버튼 줄 좌우 여백을 22px에서 `--space-4`(16px)로 줄였습니다. 모바일 화면 가장자리 여백(16px)과 맞지 않아, 시트 안 목록과 칸이 다른 화면보다 6px씩 안쪽에서 시작했습니다. 위아래 여백은 그대로입니다.
 

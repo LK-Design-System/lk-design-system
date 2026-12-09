@@ -140,6 +140,7 @@ const firstOptionRef = useRef(null);
 - `--shadow-xl`
 - `--space-2`
 - `--space-2-5`
+- `--space-4`
 
 ### Source contracts
 
