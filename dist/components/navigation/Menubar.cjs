@@ -1,10 +1,10 @@
 "use strict";Object.defineProperty(exports, "__esModule", {value: true});"use client";
 
 
-var _chunkVGIT4BWIcjs = require('../../chunk-VGIT4BWI.cjs');
+var _chunkYXEOJGJ6cjs = require('../../chunk-YXEOJGJ6.cjs');
 require('../../chunk-ZRE3UYUR.cjs');
 require('../../chunk-EM24PUG7.cjs');
-require('../../chunk-6GVVQEMR.cjs');
+require('../../chunk-W5W62HWE.cjs');
 require('../../chunk-L6VI7H4Q.cjs');
 require('../../chunk-CKEDIWZD.cjs');
 require('../../chunk-GWMGPLNW.cjs');
@@ -13,5 +13,5 @@ require('../../chunk-V2N47AGD.cjs');
 require('../../chunk-SNHGXUVK.cjs');
 
 
-exports.Menubar = _chunkVGIT4BWIcjs.Menubar;
+exports.Menubar = _chunkYXEOJGJ6cjs.Menubar;
 //# sourceMappingURL=Menubar.cjs.map

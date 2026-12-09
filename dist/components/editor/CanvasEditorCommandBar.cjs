@@ -1,13 +1,13 @@
 "use strict";Object.defineProperty(exports, "__esModule", {value: true});"use client";
 
 
-var _chunk7PP3AGXGcjs = require('../../chunk-7PP3AGXG.cjs');
-require('../../chunk-RQPG2J7J.cjs');
+var _chunkR6XHCXVVcjs = require('../../chunk-R6XHCXVV.cjs');
+require('../../chunk-TWVEB6JH.cjs');
 require('../../chunk-ZHXNBK3S.cjs');
 require('../../chunk-FVL575B5.cjs');
-require('../../chunk-P65KUIKJ.cjs');
+require('../../chunk-NOLAYI5D.cjs');
 require('../../chunk-CJUHIK6X.cjs');
 
 
-exports.CanvasEditorCommandBar = _chunk7PP3AGXGcjs.CanvasEditorCommandBar;
+exports.CanvasEditorCommandBar = _chunkR6XHCXVVcjs.CanvasEditorCommandBar;
 //# sourceMappingURL=CanvasEditorCommandBar.cjs.map
