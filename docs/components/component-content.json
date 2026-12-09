@@ -24750,14 +24750,16 @@
       "tokens": [
         "--color-semantic-background-elevated-normal",
         "--color-semantic-line-solid-normal",
+        "--radius-pill",
+        "--color-semantic-primary-surface-normal",
+        "--dur-fast",
+        "--ease-out",
         "--font-sans",
-        "--caption2-size",
+        "--caption1-size",
         "--fw-bold",
         "--fw-medium",
-        "--color-semantic-label-normal",
-        "--color-semantic-label-alternative",
-        "--dur-fast",
-        "--ease-out"
+        "--color-semantic-primary-ink",
+        "--color-semantic-label-alternative"
       ],
       "externalReferences": [
         {
@@ -33872,6 +33874,13 @@
           "owner": "Map2DCanvasProps"
         },
         {
+          "name": "controlSize",
+          "type": "'sm' | 'md'",
+          "required": false,
+          "description": "기본 줌 컨트롤 크기. sm 28px(데스크톱), md 40px(터치 화면). @default \"sm\"",
+          "owner": "Map2DCanvasProps"
+        },
+        {
           "name": "panEnabled",
           "type": "boolean",
           "required": false,
@@ -35538,6 +35547,13 @@
           "type": "'minimal' | 'on-dark' | 'surface'",
           "required": false,
           "description": "minimal: transparent group with individually surfaced controls. on-dark: transparent group with inverse controls for scene/video surfaces. surface: compact grouped surface for dense light UI.",
+          "owner": "ViewerToolbarProps"
+        },
+        {
+          "name": "size",
+          "type": "'sm' | 'md'",
+          "required": false,
+          "description": "버튼 정사각 크기. sm: 28px 데스크톱 밀집 컨트롤. md: 40px 터치 컨트롤.",
           "owner": "ViewerToolbarProps"
         },
         {
@@ -74406,8 +74422,8 @@
           "rule": "docked 캡션 — 캡션은 늘 보입니다(레이블 표시 축을 두지 않음, L-S3). 말줄임이 생긴 캡션만 DS Tooltip(hover와 focus)으로 전체 이름을 보이고 native title은 쓰지 않습니다. Material 기본 auto(4개 이상이면 선택 항목만 라벨)와 의도적으로 다르며, 한국어 영역 이름의 발견성 때문입니다."
         },
         {
-          "subject": "--caption2-line",
-          "rule": "14px"
+          "subject": "--caption1-size",
+          "rule": "{\"fontSize\":\"12px\",\"lineHeight\":\"16px\",\"letterSpacing\":\"0.0252em\"}"
         }
       ],
       "responsive": [
@@ -74471,6 +74487,7 @@
         "--_lds-nav-rail-focus-indicator",
         "--_lds-nav-rail-pressed-foreground",
         "--_lds-nav-rail-pressed-surface",
+        "--caption1-size",
         "--caption2-line",
         "--caption2-size",
         "--color-semantic-background-elevated-normal",
@@ -74478,6 +74495,7 @@
         "--color-semantic-label-alternative",
         "--color-semantic-label-normal",
         "--color-semantic-line-solid-normal",
+        "--color-semantic-primary-ink",
         "--color-semantic-primary-surface-normal",
         "--color-semantic-primary-surface-strong",
         "--component-nav-rail-docked-item-gap",
@@ -74504,6 +74522,7 @@
         "--label1-line",
         "--label1-size",
         "--radius-lg",
+        "--radius-pill",
         "--radius-xl",
         "--space-0-5",
         "--space-1",
@@ -87166,6 +87185,10 @@
           "rule": "줌 컨트롤 + 배율 표시. @default true"
         },
         {
+          "part": "controlSize",
+          "rule": "기본 줌 컨트롤 크기. sm 28px(데스크톱), md 40px(터치 화면). @default \"sm\""
+        },
+        {
           "part": "contentOrigin",
           "rule": "children 좌표의 기준점. 일반 이미지/SVG/canvas는 top-left를 사용하고, 세계 좌표 (0,0)을 뷰포트 중심에 두는 renderer만 center를 명시합니다."
         },
@@ -87212,6 +87235,13 @@
           "type": "boolean",
           "required": false,
           "description": "줌 컨트롤 + 배율 표시. @default true",
+          "owner": "Map2DCanvasProps"
+        },
+        {
+          "name": "controlSize",
+          "type": "'sm' | 'md'",
+          "required": false,
+          "description": "기본 줌 컨트롤 크기. sm 28px(데스크톱), md 40px(터치 화면). @default \"sm\"",
           "owner": "Map2DCanvasProps"
         },
         {
@@ -87336,13 +87366,6 @@
         {
           "name": "availability",
           "type": "ViewerAvailability",
-          "required": false,
-          "description": "",
-          "owner": "Map2DCanvasProps"
-        },
-        {
-          "name": "connection",
-          "type": "ViewerConnection",
           "required": false,
           "description": "",
           "owner": "Map2DCanvasProps"
@@ -88729,6 +88752,13 @@
           "type": "'minimal' | 'on-dark' | 'surface'",
           "required": false,
           "description": "minimal: transparent group with individually surfaced controls. on-dark: transparent group with inverse controls for scene/video surfaces. surface: compact grouped surface for dense light UI.",
+          "owner": "ViewerToolbarProps"
+        },
+        {
+          "name": "size",
+          "type": "'sm' | 'md'",
+          "required": false,
+          "description": "버튼 정사각 크기. sm: 28px 데스크톱 밀집 컨트롤. md: 40px 터치 컨트롤.",
           "owner": "ViewerToolbarProps"
         },
         {

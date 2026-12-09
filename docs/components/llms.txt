@@ -18526,7 +18526,7 @@ DashboardShell topology="rail-panel"의 둘째 열입니다. 고정 머리(제�
 | 명시 규칙 2 | surface — floating(기본)은 기존 68×60 카드형 레일입니다. docked는 DashboardShell topology="rail-panel"의 전체 높이 영역 레일입니다: 폭 64px(--component-nav-rail-docked-width, SideNav 접힌 레일과 같음), 항목 56×56(아이콘 20 + 간격 4 + 캡션 14 + 상하 9), 항목 간격 4px, 위아래 8px, 위 header(로고 홈 링크, 56px 블록)와 아래 footer(UserMenu collapsed, 56px 블록), 끝 구분선 1px, 카드… |
 | 명시 규칙 3 | appearance — default는 primary 틴트 선택, neutral은 SideNav neutral과 같은 무채색 선택(--component-nav-rail-neutral-, SideNav neutral 토큰과 같은 atomic 값: 채움 cool-neutral-96 + label-normal + 굵기)입니다. rail-panel 셸은 neutral을 씁니다. floating의 기존 틴트는 호환을 위해 유지합니다(L-S3b). |
 | 명시 규칙 4 | docked 캡션 — 캡션은 늘 보입니다(레이블 표시 축을 두지 않음, L-S3). 말줄임이 생긴 캡션만 DS Tooltip(hover와 focus)으로 전체 이름을 보이고 native title은 쓰지 않습니다. Material 기본 auto(4개 이상이면 선택 항목만 라벨)와 의도적으로 다르며, 한국어 영역 이름의 발견성 때문입니다. |
-| --caption2-line | 14px |
+| --caption1-size | {"fontSize":"12px","lineHeight":"16px","letterSpacing":"0.0252em"} |
 
 ## Responsive
 
@@ -18579,6 +18579,7 @@ DashboardShell topology="rail-panel"의 둘째 열입니다. 고정 머리(제�
 - `--_lds-nav-rail-focus-indicator`
 - `--_lds-nav-rail-pressed-foreground`
 - `--_lds-nav-rail-pressed-surface`
+- `--caption1-size`
 - `--caption2-line`
 - `--caption2-size`
 - `--color-semantic-background-elevated-normal`
@@ -18586,6 +18587,7 @@ DashboardShell topology="rail-panel"의 둘째 열입니다. 고정 머리(제�
 - `--color-semantic-label-alternative`
 - `--color-semantic-label-normal`
 - `--color-semantic-line-solid-normal`
+- `--color-semantic-primary-ink`
 - `--color-semantic-primary-surface-normal`
 - `--color-semantic-primary-surface-strong`
 - `--component-nav-rail-docked-item-gap`
@@ -18612,6 +18614,7 @@ DashboardShell topology="rail-panel"의 둘째 열입니다. 고정 머리(제�
 - `--label1-line`
 - `--label1-size`
 - `--radius-lg`
+- `--radius-pill`
 - `--radius-xl`
 - `--space-0-5`
 - `--space-1`
@@ -24638,6 +24641,7 @@ MQTT·WebSocket처럼 제품이 의존하는 transport의 연결 사실과 품�
 | --- | --- |
 | children | 함께 변환되는 콘텐츠(맵 이미지 · SVG 오버레이 · canvas/konva 스테이지 등). |
 | controls | 줌 컨트롤 + 배율 표시. @default true |
+| controlSize | 기본 줌 컨트롤 크기. sm 28px(데스크톱), md 40px(터치 화면). @default "sm" |
 | contentOrigin | children 좌표의 기준점. 일반 이미지/SVG/canvas는 top-left를 사용하고, 세계 좌표 (0,0)을 뷰포트 중심에 두는 renderer만 center를 명시합니다. |
 | toolbar | Optional custom viewport-local toolbar. When supplied it replaces the built-in controls. |
 | label | 접근성 라벨. @default "2D 맵 캔버스" |
@@ -24651,6 +24655,7 @@ MQTT·WebSocket처럼 제품이 의존하는 transport의 연결 사실과 품�
 | `maxZoom` | `number` | No |  |
 | `grid` | `boolean` | No | 격자 배경. @default true |
 | `controls` | `boolean` | No | 줌 컨트롤 + 배율 표시. @default true |
+| `controlSize` | `'sm' \| 'md'` | No | 기본 줌 컨트롤 크기. sm 28px(데스크톱), md 40px(터치 화면). @default "sm" |
 | `panEnabled` | `boolean` | No | 드래그 팬 사용 여부. false이면 터치 스크롤을 차단하지 않습니다. @default true |
 | `wheelZoom` | `boolean` | No | 포인터 위치를 기준으로 한 wheel/trackpad zoom. @default true |
 | `keyboard` | `boolean` | No | 뷰포트 자체에 포커스했을 때의 키보드 줌/팬 단축키. @default true |
@@ -24669,7 +24674,6 @@ MQTT·WebSocket처럼 제품이 의존하는 transport의 연결 사실과 품�
 | `scope` | `React.ReactNode` | No | 상단 우측 범위 전환 레일(층·레벨·카메라). 뷰 조작 toolbar는 우하단에 남는다. |
 | `state` | `ViewerState` | No | Legacy combined Viewer state. Prefer the orthogonal axes in new product code. |
 | `availability` | `ViewerAvailability` | No |  |
-| `connection` | `ViewerConnection` | No |  |
 
 ## States
 
@@ -25398,6 +25402,7 @@ MQTT·WebSocket처럼 제품이 의존하는 transport의 연결 사실과 품�
 | --- | --- | --- | --- |
 | `orientation` | `'vertical' \| 'horizontal'` | No |  |
 | `appearance` | `'minimal' \| 'on-dark' \| 'surface'` | No | minimal: transparent group with individually surfaced controls. on-dark: transparent group with inverse controls for scene/video surfaces. surface: compact grouped surface for dense light UI. |
+| `size` | `'sm' \| 'md'` | No | 버튼 정사각 크기. sm: 28px 데스크톱 밀집 컨트롤. md: 40px 터치 컨트롤. |
 | `label` | `string` | No | toolbar 접근성 라벨. @default "뷰어 컨트롤" |
 | `children` | `React.ReactNode` | No |  |
 | `kind` | `'command' \| 'toggle'` | No | 일회성 command와 유지되는 toggle을 구분합니다. @default "command" |

@@ -163,8 +163,8 @@
       "rule": "docked 캡션 — 캡션은 늘 보입니다(레이블 표시 축을 두지 않음, L-S3). 말줄임이 생긴 캡션만 DS Tooltip(hover와 focus)으로 전체 이름을 보이고 native title은 쓰지 않습니다. Material 기본 auto(4개 이상이면 선택 항목만 라벨)와 의도적으로 다르며, 한국어 영역 이름의 발견성 때문입니다."
     },
     {
-      "subject": "--caption2-line",
-      "rule": "14px"
+      "subject": "--caption1-size",
+      "rule": "{\"fontSize\":\"12px\",\"lineHeight\":\"16px\",\"letterSpacing\":\"0.0252em\"}"
     }
   ],
   "responsive": [
@@ -228,6 +228,7 @@
     "--_lds-nav-rail-focus-indicator",
     "--_lds-nav-rail-pressed-foreground",
     "--_lds-nav-rail-pressed-surface",
+    "--caption1-size",
     "--caption2-line",
     "--caption2-size",
     "--color-semantic-background-elevated-normal",
@@ -235,6 +236,7 @@
     "--color-semantic-label-alternative",
     "--color-semantic-label-normal",
     "--color-semantic-line-solid-normal",
+    "--color-semantic-primary-ink",
     "--color-semantic-primary-surface-normal",
     "--color-semantic-primary-surface-strong",
     "--component-nav-rail-docked-item-gap",
@@ -261,6 +263,7 @@
     "--label1-line",
     "--label1-size",
     "--radius-lg",
+    "--radius-pill",
     "--radius-xl",
     "--space-0-5",
     "--space-1",

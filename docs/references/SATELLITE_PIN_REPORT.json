@@ -1,7 +1,7 @@
 {
   "kind": "lds-satellite-pin-report",
   "generatedBy": "npm run report:satellite-pins",
-  "releaseVersion": "0.4.20",
+  "releaseVersion": "0.4.21",
   "satellites": [
     {
       "id": "robotics-ui",

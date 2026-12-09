@@ -2,7 +2,9 @@
 
 All notable package-facing changes are recorded here. The package follows semantic versioning once external publication is enabled; while `private: true` remains in effect, each release candidate must still maintain the current-version section.
 
-## Unreleased
+## 0.4.21 - 2026-12-09
+
+Paired Robotics release: `0.1.0-rc.53` (unchanged).
 
 - `ViewerToolbar`에 `size`(`sm` 28px 기본, `md` 40px)를, `Map2DCanvas`에 `controlSize`를 추가했습니다. 확대·축소·보기 초기화 버튼이 28px로 고정돼 폰에서 손가락으로 누르기 작았습니다. 기본값은 그대로라 기존 화면은 바뀌지 않습니다.
 - `BottomNav` 글자를 11px(`--caption2-size`)에서 12px(`--caption1-size`)로 키웠습니다. 선택된 탭은 주 색 글자와 아이콘 뒤 알약 바탕(`--color-semantic-primary-surface-normal`)으로 보입니다. 전에는 굵기만 달라 지금 탭이 잘 안 보였습니다.

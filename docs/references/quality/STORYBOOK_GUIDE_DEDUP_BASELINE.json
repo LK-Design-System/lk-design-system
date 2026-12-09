@@ -1,13 +1,13 @@
 {
   "metricVersion": 2,
   "inputHashes": {
-    "componentContentSha256": "ff489a7cb654428d4efee2f5a07cdb52d01cc6c2f3e9df4c593116564263822c",
+    "componentContentSha256": "a5200e098f628665cbf06815b503239638c12f0cfc88fa62e5ad8ce8429a95cd",
     "informationArchitectureAuditSha256": "d7a5cdd344e63be9768c8e63c0a3aea82637236c97fd18f5bf141df12d3c38cc"
   },
   "observed": {
     "metricVersion": 2,
     "guideDenominator": 184,
-    "totalUnits": 3366,
+    "totalUnits": 3367,
     "duplicatedUnits": 33,
     "meanDuplicatedSharePercent": 2,
     "guidesOverSixtyPercent": 0,

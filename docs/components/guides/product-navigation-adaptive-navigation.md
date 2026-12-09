@@ -58,7 +58,7 @@
 | 명시 규칙 2 | surface — floating(기본)은 기존 68×60 카드형 레일입니다. docked는 DashboardShell topology="rail-panel"의 전체 높이 영역 레일입니다: 폭 64px(--component-nav-rail-docked-width, SideNav 접힌 레일과 같음), 항목 56×56(아이콘 20 + 간격 4 + 캡션 14 + 상하 9), 항목 간격 4px, 위아래 8px, 위 header(로고 홈 링크, 56px 블록)와 아래 footer(UserMenu collapsed, 56px 블록), 끝 구분선 1px, 카드… |
 | 명시 규칙 3 | appearance — default는 primary 틴트 선택, neutral은 SideNav neutral과 같은 무채색 선택(--component-nav-rail-neutral-, SideNav neutral 토큰과 같은 atomic 값: 채움 cool-neutral-96 + label-normal + 굵기)입니다. rail-panel 셸은 neutral을 씁니다. floating의 기존 틴트는 호환을 위해 유지합니다(L-S3b). |
 | 명시 규칙 4 | docked 캡션 — 캡션은 늘 보입니다(레이블 표시 축을 두지 않음, L-S3). 말줄임이 생긴 캡션만 DS Tooltip(hover와 focus)으로 전체 이름을 보이고 native title은 쓰지 않습니다. Material 기본 auto(4개 이상이면 선택 항목만 라벨)와 의도적으로 다르며, 한국어 영역 이름의 발견성 때문입니다. |
-| --caption2-line | 14px |
+| --caption1-size | {"fontSize":"12px","lineHeight":"16px","letterSpacing":"0.0252em"} |
 
 ## Responsive
 
@@ -111,6 +111,7 @@
 - `--_lds-nav-rail-focus-indicator`
 - `--_lds-nav-rail-pressed-foreground`
 - `--_lds-nav-rail-pressed-surface`
+- `--caption1-size`
 - `--caption2-line`
 - `--caption2-size`
 - `--color-semantic-background-elevated-normal`
@@ -118,6 +119,7 @@
 - `--color-semantic-label-alternative`
 - `--color-semantic-label-normal`
 - `--color-semantic-line-solid-normal`
+- `--color-semantic-primary-ink`
 - `--color-semantic-primary-surface-normal`
 - `--color-semantic-primary-surface-strong`
 - `--component-nav-rail-docked-item-gap`
@@ -144,6 +146,7 @@
 - `--label1-line`
 - `--label1-size`
 - `--radius-lg`
+- `--radius-pill`
 - `--radius-xl`
 - `--space-0-5`
 - `--space-1`

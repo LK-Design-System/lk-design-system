@@ -35,6 +35,7 @@
 | --- | --- | --- | --- |
 | `orientation` | `'vertical' \| 'horizontal'` | No |  |
 | `appearance` | `'minimal' \| 'on-dark' \| 'surface'` | No | minimal: transparent group with individually surfaced controls. on-dark: transparent group with inverse controls for scene/video surfaces. surface: compact grouped surface for dense light UI. |
+| `size` | `'sm' \| 'md'` | No | 버튼 정사각 크기. sm: 28px 데스크톱 밀집 컨트롤. md: 40px 터치 컨트롤. |
 | `label` | `string` | No | toolbar 접근성 라벨. @default "뷰어 컨트롤" |
 | `children` | `React.ReactNode` | No |  |
 | `kind` | `'command' \| 'toggle'` | No | 일회성 command와 유지되는 toggle을 구분합니다. @default "command" |

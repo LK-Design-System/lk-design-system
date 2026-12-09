@@ -49,6 +49,13 @@
       "owner": "ViewerToolbarProps"
     },
     {
+      "name": "size",
+      "type": "'sm' | 'md'",
+      "required": false,
+      "description": "버튼 정사각 크기. sm: 28px 데스크톱 밀집 컨트롤. md: 40px 터치 컨트롤.",
+      "owner": "ViewerToolbarProps"
+    },
+    {
       "name": "label",
       "type": "string",
       "required": false,

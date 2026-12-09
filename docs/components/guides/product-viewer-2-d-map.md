@@ -30,6 +30,7 @@
 | --- | --- |
 | children | 함께 변환되는 콘텐츠(맵 이미지 · SVG 오버레이 · canvas/konva 스테이지 등). |
 | controls | 줌 컨트롤 + 배율 표시. @default true |
+| controlSize | 기본 줌 컨트롤 크기. sm 28px(데스크톱), md 40px(터치 화면). @default "sm" |
 | contentOrigin | children 좌표의 기준점. 일반 이미지/SVG/canvas는 top-left를 사용하고, 세계 좌표 (0,0)을 뷰포트 중심에 두는 renderer만 center를 명시합니다. |
 | toolbar | Optional custom viewport-local toolbar. When supplied it replaces the built-in controls. |
 | label | 접근성 라벨. @default "2D 맵 캔버스" |
@@ -43,6 +44,7 @@
 | `maxZoom` | `number` | No |  |
 | `grid` | `boolean` | No | 격자 배경. @default true |
 | `controls` | `boolean` | No | 줌 컨트롤 + 배율 표시. @default true |
+| `controlSize` | `'sm' \| 'md'` | No | 기본 줌 컨트롤 크기. sm 28px(데스크톱), md 40px(터치 화면). @default "sm" |
 | `panEnabled` | `boolean` | No | 드래그 팬 사용 여부. false이면 터치 스크롤을 차단하지 않습니다. @default true |
 | `wheelZoom` | `boolean` | No | 포인터 위치를 기준으로 한 wheel/trackpad zoom. @default true |
 | `keyboard` | `boolean` | No | 뷰포트 자체에 포커스했을 때의 키보드 줌/팬 단축키. @default true |
@@ -61,7 +63,6 @@
 | `scope` | `React.ReactNode` | No | 상단 우측 범위 전환 레일(층·레벨·카메라). 뷰 조작 toolbar는 우하단에 남는다. |
 | `state` | `ViewerState` | No | Legacy combined Viewer state. Prefer the orthogonal axes in new product code. |
 | `availability` | `ViewerAvailability` | No |  |
-| `connection` | `ViewerConnection` | No |  |
 
 ## States
 

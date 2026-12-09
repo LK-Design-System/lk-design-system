@@ -30,6 +30,10 @@
       "rule": "줌 컨트롤 + 배율 표시. @default true"
     },
     {
+      "part": "controlSize",
+      "rule": "기본 줌 컨트롤 크기. sm 28px(데스크톱), md 40px(터치 화면). @default \"sm\""
+    },
+    {
       "part": "contentOrigin",
       "rule": "children 좌표의 기준점. 일반 이미지/SVG/canvas는 top-left를 사용하고, 세계 좌표 (0,0)을 뷰포트 중심에 두는 renderer만 center를 명시합니다."
     },
@@ -76,6 +80,13 @@
       "type": "boolean",
       "required": false,
       "description": "줌 컨트롤 + 배율 표시. @default true",
+      "owner": "Map2DCanvasProps"
+    },
+    {
+      "name": "controlSize",
+      "type": "'sm' | 'md'",
+      "required": false,
+      "description": "기본 줌 컨트롤 크기. sm 28px(데스크톱), md 40px(터치 화면). @default \"sm\"",
       "owner": "Map2DCanvasProps"
     },
     {
@@ -200,13 +211,6 @@
     {
       "name": "availability",
       "type": "ViewerAvailability",
-      "required": false,
-      "description": "",
-      "owner": "Map2DCanvasProps"
-    },
-    {
-      "name": "connection",
-      "type": "ViewerConnection",
       "required": false,
       "description": "",
       "owner": "Map2DCanvasProps"
