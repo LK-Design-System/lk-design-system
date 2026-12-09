@@ -3,7 +3,7 @@
   "kind": "lds-package-documentation",
   "package": {
     "name": "@lk-design-system/lds-core",
-    "version": "0.4.15",
+    "version": "0.4.16",
     "layer": "core"
   },
   "adoption": {
@@ -62,7 +62,7 @@
   },
   "source": {
     "repository": "LK-Design-System/lk-design-system",
-    "ref": "lds-v0.4.15",
+    "ref": "lds-v0.4.16",
     "documents": [
       {
         "path": "docs/ACCESSIBILITY_CONTRACTS.md",
@@ -237,8 +237,8 @@
   "resources": {
     "tokens": {
       "fileCount": 6,
-      "bytes": 39026,
-      "sha256": "f982471c624c1082b663a145055ae22d7d095aef053e976f89bc92f976236d3f"
+      "bytes": 39632,
+      "sha256": "dca740b3ff4cdc7f0cc01fccc2920c3fba91475a9a04fba6fd67dec5f3b24024"
     },
     "assets": {
       "fileCount": 366,
@@ -299,7 +299,7 @@
     },
     {
       "path": "adoption-workflow.md",
-      "sha256": "f42163d451b97fc774af2518b8e3f26930ded73ec95a975d45fe7bc771442f7e",
+      "sha256": "8a1e6711349596877eec484a521aeab3fe136ffc5bdf81cc7a8398ef6aa6f1b3",
       "sources": [
         {
           "path": "docs/LDS_UI_ADOPTION_WORKFLOW.md",
@@ -349,7 +349,7 @@
     },
     {
       "path": "components/README.md",
-      "sha256": "5c9f458c5c889d3ba982a73b58900252412461c5b2eee0ae0b138d5a4b93890a",
+      "sha256": "5298ce31b9436ffcd777d19c48822d9ae17ed60067e83f713a68bba4b4e95c65",
       "sources": [
         {
           "path": "docs/components/README.md",
@@ -579,7 +579,7 @@
     },
     {
       "path": "llms.txt",
-      "sha256": "4767f87d576ea5a66a1bc0cb972b35e79708c246bc04ee9cc9a5f1317221c448",
+      "sha256": "68aab4f829cdddd10fd67724fe56894df1c68936838950ebb6c803f305f5db18",
       "sources": [
         {
           "path": "llms.txt",
@@ -599,7 +599,7 @@
     },
     {
       "path": "policies/ACCESSIBILITY_CONTRACTS.md",
-      "sha256": "6c88fcf9d0b594c8e2228f14bca87de28341b01403fd732570045a9d6ac7415b",
+      "sha256": "42ed16ceccc690fa91facae7f8f66e7bc44ad0e13175682e75758dd86fb8caf1",
       "sources": [
         {
           "path": "docs/ACCESSIBILITY_CONTRACTS.md",
@@ -609,7 +609,7 @@
     },
     {
       "path": "policies/COMPONENT_WORKFLOW.md",
-      "sha256": "99216ab42bd02474634f6b720922a9a2b6a061940cf387a2d66dc19fdced3de8",
+      "sha256": "ab5072ebb7819462ed877cb457fe02fabf182f1844c4b3b2cd228dec77eb2ee4",
       "sources": [
         {
           "path": "docs/COMPONENT_WORKFLOW.md",
@@ -619,7 +619,7 @@
     },
     {
       "path": "policies/COPY_REVIEW_CONTRACT.md",
-      "sha256": "c16236f150444f4da1fbada77a00d4f76c7ef359698c88d27215c03ee3fff876",
+      "sha256": "9acceb11915fc45155eacaf1864126271383bb5cf10a676013141f6eb8833d39",
       "sources": [
         {
           "path": "docs/COPY_REVIEW_CONTRACT.md",
@@ -629,7 +629,7 @@
     },
     {
       "path": "policies/PACKAGE_MIGRATION_GUIDE.md",
-      "sha256": "aca06322fd6d4d2dec5ba8fa544ee2438c21cebbd0f3518feeb541f23f1466f7",
+      "sha256": "4e7c8db2f0eb09da1f0cd62dc11f054befa07c5e1f249b459a53c896f5f5d776",
       "sources": [
         {
           "path": "docs/PACKAGE_MIGRATION_GUIDE.md",
@@ -649,7 +649,7 @@
     },
     {
       "path": "policies/TOKEN_GOVERNANCE.md",
-      "sha256": "3005d7fb89a48de2e7501b43cfcd40e0017f4f2d9c6719a9217648bcae32a68a",
+      "sha256": "9f2ffef9af4770190106fdacdd19c011c05742e25760c94f10f262a15b6ebfad",
       "sources": [
         {
           "path": "docs/TOKEN_GOVERNANCE.md",
