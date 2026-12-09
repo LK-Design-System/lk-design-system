@@ -79,9 +79,20 @@
   outline-offset: 0 !important;
 }
 
+/* Select, Textarea, DatePicker and TimePicker draw their focus border and halo on the
+   bordered element itself. Under the global 2px-offset ring that read as three rings
+   (border, gap ring, halo). Like Input, keyboard focus shows one 2px outline touching
+   the border and no halo. Pointer focus on these buttons keeps the border and halo. */
+:where([data-lds-field-focus]):focus-visible {
+  outline: var(--lds-focus-outline, 2px solid var(--color-semantic-focus-indicator)) !important;
+  outline-offset: 0 !important;
+  box-shadow: none !important;
+}
+
 @media (forced-colors: active) {
   .lk-input-control:has(> input.lk-input:focus-visible),
-  .lk-password-input-control:has(> input[data-lds-focus-target]:focus-visible) {
+  .lk-password-input-control:has(> input[data-lds-focus-target]:focus-visible),
+  :where([data-lds-field-focus]):focus-visible {
     outline-color: Highlight !important;
   }
 }

@@ -2,6 +2,10 @@
 
 All notable package-facing changes are recorded here. The package follows semantic versioning once external publication is enabled; while `private: true` remains in effect, each release candidate must still maintain the current-version section.
 
+## Unreleased
+
+- `Select`·`Textarea`·`DatePicker`·`TimePicker`의 키보드 포커스 표시를 한 겹으로 줄였습니다. 이 요소들은 포커스 테두리와 halo를 직접 그리는데, 전역 `:focus-visible` 링이 2px 띄워 한 번 더 그려 세 겹으로 보였습니다. 이제 `Input`처럼 테두리에 붙은 2px outline 하나만 보이고 halo는 없습니다. 마우스로 연 상태의 테두리와 halo는 그대로입니다. forced-colors에서는 `Highlight` outline을 그립니다.
+
 ## 0.4.15 - 2026-12-09
 
 Paired Robotics release: `0.1.0-rc.53` (unchanged).

@@ -504,6 +504,7 @@ export const Select = React.forwardRef(function Select({
           ref={mergedTriggerRef}
           id={selId}
           data-slot="trigger"
+          data-lds-field-focus=""
           data-open={visualOpen ? 'true' : undefined}
           data-disabled={disabledState ? 'true' : undefined}
           data-readonly={readOnly ? 'true' : undefined}

@@ -15,6 +15,7 @@ function TimeSelect({ value, options, onChange, height, size, ariaLabel, disable
   return (
     <span style={{ position: 'relative', display: 'inline-flex', ...(compact ? { flex: '1 1 0', minWidth: 0 } : null) }}>
       <select
+        data-lds-field-focus=""
         value={value}
         disabled={disabled}
         autoFocus={autoFocus}
@@ -164,7 +165,7 @@ export function TimePicker({
 
   if (field) return <Popover {...rest} open={open} onOpenChange={changeOpen} ariaLabel={ariaLabel ?? '시간 선택'} width={withSeconds ? 304 : 240}
     styles={{ panel: { minWidth: 0, maxWidth: 'calc(100vw - 32px)', boxSizing: 'border-box' } }} style={style}
-    trigger={<button ref={triggerRef} type="button" disabled={unavailable} aria-label={`${ariaLabel ?? '시간 선택'}${renderedValue ? `, ${renderedValue}` : ''}`}
+    trigger={<button ref={triggerRef} data-lds-field-focus="" type="button" disabled={unavailable} aria-label={`${ariaLabel ?? '시간 선택'}${renderedValue ? `, ${renderedValue}` : ''}`}
       onFocus={() => setFocused(true)} onBlur={() => setFocused(false)}
       style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'space-between', gap: 'var(--component-input-gap)', height,
         minWidth: withSeconds ? 148 : 128, padding: '0 var(--component-input-padding-x)', boxSizing: 'border-box',

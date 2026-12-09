@@ -94,6 +94,7 @@ export const Textarea = React.forwardRef(function Textarea({
         id={taId}
         rows={rows}
         data-slot="textarea"
+        data-lds-field-focus=""
         data-lds-field=""
         {...rest}
         className={partClassName(classNames, 'textarea', textareaClassName) || undefined}

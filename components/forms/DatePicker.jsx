@@ -87,6 +87,7 @@ export function DatePicker({ value, defaultValue, onChange, isDateDisabled, minD
       {...rest}
       trigger={<button
         ref={buttonRef}
+        data-lds-field-focus=""
         type="button"
         disabled={disabled}
         aria-label={triggerLabel}
