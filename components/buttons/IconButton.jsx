@@ -87,6 +87,9 @@ export function IconButton({
   const disabledState = disabled || disable;
   const ariaBlocked = ariaDisabled === true || ariaDisabled === 'true';
   const blocked = disabledState || ariaBlocked;
+  // 바탕 없는 plain은 못 누를 때도 바탕·테두리를 채우지 않고 아이콘만 흐리게 한다.
+  // 채우면 도구 줄·머리 줄의 아이콘 사이에 회색 상자가 생겨 누를 수 있는 버튼처럼 보인다.
+  const quiet = variant === 'plain' && !alternative;
   return (
     <button
       {...rest}
@@ -123,14 +126,14 @@ export function IconButton({
         height: resolvedSize,
         color: blocked ? 'var(--color-semantic-label-disable)' : p.fg,
         background: blocked
-          ? 'var(--color-semantic-fill-normal)'
+          ? (quiet ? 'transparent' : 'var(--color-semantic-fill-normal)')
           : pressed
             ? `color-mix(in srgb, ${p.bgHover || p.bg} 88%, var(--color-semantic-label-normal))`
             : hover
               ? `color-mix(in srgb, ${p.bgHover || p.bg} 96%, var(--color-semantic-label-normal))`
               : p.bg,
         border: blocked
-          ? 'var(--border-thin) solid var(--color-semantic-line-normal-neutral)'
+          ? (quiet ? p.bd : 'var(--border-thin) solid var(--color-semantic-line-normal-neutral)')
           : p.bd,
         borderRadius: round ? 'var(--radius-pill)' : 'var(--radius-md)',
         cursor: blocked ? 'not-allowed' : 'pointer',

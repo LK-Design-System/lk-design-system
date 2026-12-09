@@ -315,7 +315,10 @@ export function useFloatingPosition({
 
       if (strategy === 'fixed') {
         const renderedWidth = Math.min(naturalWidth, availableWidth);
-        const renderedHeight = Math.min(naturalHeight, availableHeight);
+        // 위치는 실제로 그려진 높이로 잡는다. 패널이 자기 CSS max-height(예: Select 목록 260px)로
+        // 내용(scrollHeight)보다 짧게 그려지면, 내용 높이로 위쪽 자리를 잡을 때 패널이 트리거에서
+        // 그 차이만큼 떨어져 뜬다. 뒤집을지 말지는 위의 naturalHeight로 그대로 정한다.
+        const renderedHeight = Math.min(panelRect.height || naturalHeight, availableHeight);
         const unclampedX = verticalPlacement
           ? (align === 'right' || align === 'trailing'
             ? anchorRect.right - renderedWidth
