@@ -2,7 +2,9 @@
 
 All notable package-facing changes are recorded here. The package follows semantic versioning once external publication is enabled; while `private: true` remains in effect, each release candidate must still maintain the current-version section.
 
-## Unreleased
+## 0.4.15 - 2026-12-09
+
+Paired Robotics release: `0.1.0-rc.53` (unchanged).
 
 - `Select`를 `withinPortal={false}`로 쓸 때 목록 폭이 글자 길이로 잡혀 입력칸보다 좁던 문제를 고쳤습니다. 이제 Portal일 때와 같이 목록이 입력칸과 같은 폭입니다.
 
