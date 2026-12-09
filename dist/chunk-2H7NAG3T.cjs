@@ -1,27 +1,27 @@
-"use client";
-import {
-  FieldLabel,
-  FieldMessage,
-  FieldStatusIcon,
-  fieldBackground,
-  fieldBorderColor,
-  fieldTypography,
-  mergeIds
-} from "./chunk-X7H56OQ2.js";
-import {
-  useResolvedControlSize
-} from "./chunk-EEL7ELPX.js";
-import {
-  componentVars,
-  partClassName,
-  partStyle
-} from "./chunk-A2U7YIGP.js";
+"use strict";Object.defineProperty(exports, "__esModule", {value: true}); function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; } function _nullishCoalesce(lhs, rhsFn) { if (lhs != null) { return lhs; } else { return rhsFn(); } }"use client";
+
+
+
+
+
+
+
+
+var _chunkLFAXMEAWcjs = require('./chunk-LFAXMEAW.cjs');
+
+
+var _chunkZAM5AMCOcjs = require('./chunk-ZAM5AMCO.cjs');
+
+
+
+
+var _chunkGWMGPLNWcjs = require('./chunk-GWMGPLNW.cjs');
 
 // components/forms/Textarea.jsx
-import React from "react";
-import { jsx, jsxs } from "react/jsx-runtime";
+var _react = require('react'); var _react2 = _interopRequireDefault(_react);
+var _jsxruntime = require('react/jsx-runtime');
 function usePlaceholderStyle() {
-  React.useEffect(() => {
+  _react2.default.useEffect(() => {
     if (typeof document === "undefined" || document.getElementById("lk-field-ph")) return;
     const el = document.createElement("style");
     el.id = "lk-field-ph";
@@ -29,7 +29,7 @@ function usePlaceholderStyle() {
     document.head.appendChild(el);
   }, []);
 }
-var Textarea = React.forwardRef(function Textarea2({
+var Textarea = _react2.default.forwardRef(function Textarea2({
   label,
   helper,
   error,
@@ -54,13 +54,13 @@ var Textarea = React.forwardRef(function Textarea2({
   rootRef,
   ...rest
 }, forwardedRef) {
-  const autoId = React.useId();
+  const autoId = _react2.default.useId();
   const taId = id || `ta-${autoId}`;
-  const message = error ?? helper;
+  const message = _nullishCoalesce(error, () => ( helper));
   const messageId = message != null ? `${taId}-message` : void 0;
-  const [focused, setFocused] = React.useState(false);
-  const [hover, setHover] = React.useState(false);
-  const resolvedSize = useResolvedControlSize(size);
+  const [focused, setFocused] = _react2.default.useState(false);
+  const [hover, setHover] = _react2.default.useState(false);
+  const resolvedSize = _chunkZAM5AMCOcjs.useResolvedControlSize.call(void 0, size);
   const normalizedSize = resolvedSize === "small" ? "sm" : resolvedSize === "medium" ? "md" : resolvedSize === "large" ? "lg" : resolvedSize;
   const disabled = !!rest.disabled || disable || interaction === "inactive";
   const readOnly = !!rest.readOnly;
@@ -68,10 +68,10 @@ var Textarea = React.forwardRef(function Textarea2({
   const activeHover = !readOnly && (hover || active || interaction === "hovered" || interaction === "active" || interaction === "active-focused");
   const isInvalid = invalid || status === "negative" || error != null;
   usePlaceholderStyle();
-  const ring = fieldBorderColor({ disabled, readOnly, invalid: isInvalid, status, focused: activeFocus, hovered: activeHover });
+  const ring = _chunkLFAXMEAWcjs.fieldBorderColor.call(void 0, { disabled, readOnly, invalid: isInvalid, status, focused: activeFocus, hovered: activeHover });
   const minHeight = normalizedSize === "sm" ? 96 : normalizedSize === "lg" ? 160 : 120;
   const resizeMode = resize === "fixed" ? "none" : resize === "limit" ? "vertical" : "vertical";
-  return /* @__PURE__ */ jsxs(
+  return /* @__PURE__ */ _jsxruntime.jsxs.call(void 0,
     "div",
     {
       ref: rootRef,
@@ -80,36 +80,37 @@ var Textarea = React.forwardRef(function Textarea2({
       "data-readonly": readOnly ? "true" : void 0,
       "data-invalid": isInvalid ? "true" : void 0,
       "data-size": normalizedSize,
-      className: partClassName(classNames, "root", className) || void 0,
-      style: { ...componentVars(vars, "--lds-textarea-"), display: "flex", flexDirection: "column", gap: "var(--component-input-stack-gap)", ...partStyle(styles, "root"), ...style },
+      className: _chunkGWMGPLNWcjs.partClassName.call(void 0, classNames, "root", className) || void 0,
+      style: { ..._chunkGWMGPLNWcjs.componentVars.call(void 0, vars, "--lds-textarea-"), display: "flex", flexDirection: "column", gap: "var(--component-input-stack-gap)", ..._chunkGWMGPLNWcjs.partStyle.call(void 0, styles, "root"), ...style },
       children: [
-        /* @__PURE__ */ jsx(
-          FieldLabel,
+        /* @__PURE__ */ _jsxruntime.jsx.call(void 0,
+          _chunkLFAXMEAWcjs.FieldLabel,
           {
             "data-slot": "label",
-            className: partClassName(classNames, "label") || void 0,
-            style: partStyle(styles, "label"),
+            className: _chunkGWMGPLNWcjs.partClassName.call(void 0, classNames, "label") || void 0,
+            style: _chunkGWMGPLNWcjs.partStyle.call(void 0, styles, "label"),
             htmlFor: taId,
             label,
             required,
             disabled
           }
         ),
-        /* @__PURE__ */ jsxs("div", { "data-slot": "control", className: partClassName(classNames, "control") || void 0, style: { position: "relative", ...partStyle(styles, "control") }, children: [
-          /* @__PURE__ */ jsx(
+        /* @__PURE__ */ _jsxruntime.jsxs.call(void 0, "div", { "data-slot": "control", className: _chunkGWMGPLNWcjs.partClassName.call(void 0, classNames, "control") || void 0, style: { position: "relative", ..._chunkGWMGPLNWcjs.partStyle.call(void 0, styles, "control") }, children: [
+          /* @__PURE__ */ _jsxruntime.jsx.call(void 0,
             "textarea",
             {
               ref: forwardedRef,
               id: taId,
               rows,
               "data-slot": "textarea",
+              "data-lds-field-focus": "",
               "data-lds-field": "",
               ...rest,
-              className: partClassName(classNames, "textarea", textareaClassName) || void 0,
+              className: _chunkGWMGPLNWcjs.partClassName.call(void 0, classNames, "textarea", textareaClassName) || void 0,
               disabled,
               readOnly,
               required,
-              "aria-describedby": mergeIds(rest["aria-describedby"], messageId),
+              "aria-describedby": _chunkLFAXMEAWcjs.mergeIds.call(void 0, rest["aria-describedby"], messageId),
               "aria-invalid": isInvalid || rest["aria-invalid"] || void 0,
               onFocus: (e) => {
                 setFocused(true);
@@ -133,31 +134,31 @@ var Textarea = React.forwardRef(function Textarea2({
                 minHeight: `var(--lds-textarea-min-height, ${minHeight}px)`,
                 maxHeight: resize === "limit" ? `var(--lds-textarea-max-height, ${minHeight * 2}px)` : void 0,
                 padding: `var(--lds-textarea-padding, var(--space-3) ${isInvalid || status === "positive" ? "var(--space-10)" : "var(--space-3)"} var(--space-3) var(--space-3))`,
-                background: fieldBackground({ disabled, readOnly }),
+                background: _chunkLFAXMEAWcjs.fieldBackground.call(void 0, { disabled, readOnly }),
                 color: disabled ? "var(--color-semantic-label-disable)" : "var(--component-input-text-color)",
                 border: `var(--component-input-border-width) solid ${ring}`,
                 borderRadius: "var(--lds-textarea-radius, var(--component-input-radius))",
                 boxShadow: activeFocus && !isInvalid ? "var(--component-input-focus-shadow)" : "none",
                 transition: "border-color var(--dur-base) var(--ease-out), box-shadow var(--dur-base) var(--ease-out)",
                 fontFamily: "var(--font-sans)",
-                ...fieldTypography(normalizedSize),
+                ..._chunkLFAXMEAWcjs.fieldTypography.call(void 0, normalizedSize),
                 outline: "none",
                 boxSizing: "border-box",
                 cursor: disabled ? "not-allowed" : readOnly ? "text" : void 0,
-                ...partStyle(styles, "textarea"),
+                ..._chunkGWMGPLNWcjs.partStyle.call(void 0, styles, "textarea"),
                 ...textareaStyle
               }
             }
           ),
-          (isInvalid || status === "positive") && /* @__PURE__ */ jsx("span", { "data-slot": "statusIcon", className: partClassName(classNames, "statusIcon") || void 0, style: { position: "absolute", top: "var(--space-3)", right: "var(--space-3)", display: "inline-flex", pointerEvents: "none", ...partStyle(styles, "statusIcon") }, children: /* @__PURE__ */ jsx(FieldStatusIcon, { invalid: isInvalid, status }) })
+          (isInvalid || status === "positive") && /* @__PURE__ */ _jsxruntime.jsx.call(void 0, "span", { "data-slot": "statusIcon", className: _chunkGWMGPLNWcjs.partClassName.call(void 0, classNames, "statusIcon") || void 0, style: { position: "absolute", top: "var(--space-3)", right: "var(--space-3)", display: "inline-flex", pointerEvents: "none", ..._chunkGWMGPLNWcjs.partStyle.call(void 0, styles, "statusIcon") }, children: /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkLFAXMEAWcjs.FieldStatusIcon, { invalid: isInvalid, status }) })
         ] }),
-        /* @__PURE__ */ jsx(FieldMessage, { "data-slot": "message", className: partClassName(classNames, "message") || void 0, style: partStyle(styles, "message"), id: messageId, message, error, status })
+        /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkLFAXMEAWcjs.FieldMessage, { "data-slot": "message", className: _chunkGWMGPLNWcjs.partClassName.call(void 0, classNames, "message") || void 0, style: _chunkGWMGPLNWcjs.partStyle.call(void 0, styles, "message"), id: messageId, message, error, status })
       ]
     }
   );
 });
 
-export {
-  Textarea
-};
-//# sourceMappingURL=chunk-HDJPYKTG.js.map
+
+
+exports.Textarea = Textarea;
+//# sourceMappingURL=chunk-2H7NAG3T.cjs.map

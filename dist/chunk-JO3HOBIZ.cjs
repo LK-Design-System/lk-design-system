@@ -1,7 +1,7 @@
 "use strict";Object.defineProperty(exports, "__esModule", {value: true}); function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }"use client";
 
 
-var _chunkHWUYTRP5cjs = require('./chunk-HWUYTRP5.cjs');
+var _chunkX336WRPVcjs = require('./chunk-X336WRPV.cjs');
 
 
 var _chunkCKEDIWZDcjs = require('./chunk-CKEDIWZD.cjs');
@@ -51,7 +51,7 @@ function RefreshControl({
           lastUpdated
         ] }),
         Array.isArray(autoRefreshOptions) && autoRefreshOptions.length > 0 && /* @__PURE__ */ _jsxruntime.jsx.call(void 0,
-          _chunkHWUYTRP5cjs.Select,
+          _chunkX336WRPVcjs.Select,
           {
             value: autoRefreshValue,
             onChange: onAutoRefreshChange,
@@ -91,4 +91,4 @@ function RefreshControl({
 
 
 exports.RefreshControl = RefreshControl;
-//# sourceMappingURL=chunk-L7VSKR3F.cjs.map
+//# sourceMappingURL=chunk-JO3HOBIZ.cjs.map

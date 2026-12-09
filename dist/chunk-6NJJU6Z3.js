@@ -480,6 +480,7 @@ var Select = React.forwardRef(function Select2({
               ref: mergedTriggerRef,
               id: selId,
               "data-slot": "trigger",
+              "data-lds-field-focus": "",
               "data-open": visualOpen ? "true" : void 0,
               "data-disabled": disabledState ? "true" : void 0,
               "data-readonly": readOnly ? "true" : void 0,
@@ -654,4 +655,4 @@ var Select = React.forwardRef(function Select2({
 export {
   Select
 };
-//# sourceMappingURL=chunk-4LPEUPLN.js.map
+//# sourceMappingURL=chunk-6NJJU6Z3.js.map

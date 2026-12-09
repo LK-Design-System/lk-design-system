@@ -322,6 +322,7 @@ function TimeSelect({ value, options, onChange, height, size, ariaLabel, disable
     /* @__PURE__ */ _jsxruntime.jsx.call(void 0,
       "select",
       {
+        "data-lds-field-focus": "",
         value,
         disabled,
         autoFocus,
@@ -520,6 +521,7 @@ function TimePicker({
         "button",
         {
           ref: triggerRef,
+          "data-lds-field-focus": "",
           type: "button",
           disabled: unavailable,
           "aria-label": `${_nullishCoalesce(ariaLabel, () => ( "\uC2DC\uAC04 \uC120\uD0DD"))}${renderedValue ? `, ${renderedValue}` : ""}`,
@@ -570,4 +572,4 @@ function TimePicker({
 
 
 exports.TimePicker = TimePicker;
-//# sourceMappingURL=chunk-YFOBQSOR.cjs.map
+//# sourceMappingURL=chunk-52HM4TNB.cjs.map

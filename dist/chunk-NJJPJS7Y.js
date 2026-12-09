@@ -84,6 +84,7 @@ function DatePicker({ value, defaultValue, onChange, isDateDisabled, minDate, ma
         "button",
         {
           ref: buttonRef,
+          "data-lds-field-focus": "",
           type: "button",
           disabled,
           "aria-label": triggerLabel,
@@ -106,4 +107,4 @@ function DatePicker({ value, defaultValue, onChange, isDateDisabled, minDate, ma
 export {
   DatePicker
 };
-//# sourceMappingURL=chunk-RDA46VEO.js.map
+//# sourceMappingURL=chunk-NJJPJS7Y.js.map
