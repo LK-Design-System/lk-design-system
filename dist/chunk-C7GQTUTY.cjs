@@ -4,7 +4,7 @@
 var _chunkNHCW5DNHcjs = require('./chunk-NHCW5DNH.cjs');
 
 
-var _chunkJBZAXIDLcjs = require('./chunk-JBZAXIDL.cjs');
+var _chunkHWUYTRP5cjs = require('./chunk-HWUYTRP5.cjs');
 
 
 var _chunkL6VI7H4Qcjs = require('./chunk-L6VI7H4Q.cjs');
@@ -99,7 +99,7 @@ function DataExportAction({
       children: [
         /* @__PURE__ */ _jsxruntime.jsxs.call(void 0, "div", { style: { display: "flex", alignItems: "center", gap: "var(--space-2)", flexWrap: "wrap", minWidth: 0 }, children: [
           /* @__PURE__ */ _jsxruntime.jsx.call(void 0,
-            _chunkJBZAXIDLcjs.Select,
+            _chunkHWUYTRP5cjs.Select,
             {
               value: format,
               onChange: setFormat,
@@ -111,7 +111,7 @@ function DataExportAction({
             }
           ),
           /* @__PURE__ */ _jsxruntime.jsx.call(void 0,
-            _chunkJBZAXIDLcjs.Select,
+            _chunkHWUYTRP5cjs.Select,
             {
               value: scope,
               onChange: setScope,
@@ -169,4 +169,4 @@ function DataExportAction({
 
 
 exports.DataExportAction = DataExportAction;
-//# sourceMappingURL=chunk-3Q4KW3HA.cjs.map
+//# sourceMappingURL=chunk-C7GQTUTY.cjs.map

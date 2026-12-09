@@ -563,7 +563,9 @@ var Select = React.forwardRef(function Select2({
               style: {
                 ...componentVars(vars, "--lds-select-"),
                 ...withinPortal ? { position: "fixed", top: dropdownPosition.y ?? -9999, left: dropdownPosition.x ?? -9999, right: "auto", bottom: "auto", translate: "none" } : inlineFloatingStyle({ placement: dropdownPosition.placement, align, offset, shiftX: dropdownPosition.shiftX, shiftY: dropdownPosition.shiftY }),
-                width: withinPortal ? triggerRef.current?.getBoundingClientRect().width : void 0,
+                // Portal or inline, the list is as wide as the field. Inline, the positioned control is the containing block.
+                width: withinPortal ? triggerRef.current?.getBoundingClientRect().width : "100%",
+                boxSizing: "border-box",
                 opacity: withinPortal && (dropdownPosition.x == null || dropdownPosition.y == null) ? 0 : 1,
                 pointerEvents: withinPortal && (dropdownPosition.x == null || dropdownPosition.y == null) ? "none" : "auto",
                 zIndex: overlayLayer.zIndex,
@@ -652,4 +654,4 @@ var Select = React.forwardRef(function Select2({
 export {
   Select
 };
-//# sourceMappingURL=chunk-RN2JHA33.js.map
+//# sourceMappingURL=chunk-4LPEUPLN.js.map

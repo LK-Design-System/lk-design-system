@@ -563,7 +563,9 @@ var Select = _react2.default.forwardRef(function Select2({
               style: {
                 ..._chunkGWMGPLNWcjs.componentVars.call(void 0, vars, "--lds-select-"),
                 ...withinPortal ? { position: "fixed", top: _nullishCoalesce(dropdownPosition.y, () => ( -9999)), left: _nullishCoalesce(dropdownPosition.x, () => ( -9999)), right: "auto", bottom: "auto", translate: "none" } : _chunk6GVVQEMRcjs.inlineFloatingStyle.call(void 0, { placement: dropdownPosition.placement, align, offset, shiftX: dropdownPosition.shiftX, shiftY: dropdownPosition.shiftY }),
-                width: withinPortal ? _optionalChain([triggerRef, 'access', _25 => _25.current, 'optionalAccess', _26 => _26.getBoundingClientRect, 'call', _27 => _27(), 'access', _28 => _28.width]) : void 0,
+                // Portal or inline, the list is as wide as the field. Inline, the positioned control is the containing block.
+                width: withinPortal ? _optionalChain([triggerRef, 'access', _25 => _25.current, 'optionalAccess', _26 => _26.getBoundingClientRect, 'call', _27 => _27(), 'access', _28 => _28.width]) : "100%",
+                boxSizing: "border-box",
                 opacity: withinPortal && (dropdownPosition.x == null || dropdownPosition.y == null) ? 0 : 1,
                 pointerEvents: withinPortal && (dropdownPosition.x == null || dropdownPosition.y == null) ? "none" : "auto",
                 zIndex: overlayLayer.zIndex,
@@ -652,4 +654,4 @@ var Select = _react2.default.forwardRef(function Select2({
 
 
 exports.Select = Select;
-//# sourceMappingURL=chunk-JBZAXIDL.cjs.map
+//# sourceMappingURL=chunk-HWUYTRP5.cjs.map
