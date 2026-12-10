@@ -55,7 +55,7 @@ function DatePicker({ value, defaultValue, onChange, isDateDisabled, minDate, ma
       },
       ariaLabel: ariaLabel ?? placeholder,
       width: 334,
-      styles: { trigger: { width: full ? "100%" : void 0 }, panel: { padding: 0, border: 0, borderRadius: "var(--radius-xl)", background: "transparent", scrollbarGutter: "auto" } },
+      styles: { trigger: { width: "100%" }, panel: { padding: 0, border: 0, borderRadius: "var(--radius-xl)", background: "transparent", scrollbarGutter: "auto" } },
       style: { position: "relative", display: full ? "block" : "inline-block", width: full ? "100%" : void 0, ...style },
       onKeyDown: (event) => {
         onKeyDown?.(event);
@@ -92,7 +92,7 @@ function DatePicker({ value, defaultValue, onChange, isDateDisabled, minDate, ma
           "aria-describedby": ariaDescribedBy,
           onFocus: () => setFocused(true),
           onBlur: () => setFocused(false),
-          style: { display: "inline-flex", alignItems: "center", gap: "var(--component-input-gap)", width: full ? "100%" : void 0, height: h, padding: "0 var(--component-input-padding-x)", minWidth: full ? 0 : 200, boxSizing: "border-box", background: disabled ? "var(--color-semantic-fill-normal)" : "var(--component-input-bg)", border: `1px solid ${borderColor}`, borderRadius: "var(--component-input-radius)", boxShadow: focused || open ? "var(--component-input-focus-shadow)" : "none", cursor: disabled ? "not-allowed" : "pointer", fontFamily: "var(--font-sans)", ...fieldTypography(size), color: disabled ? "var(--color-semantic-label-disable)" : sel ? "var(--color-semantic-label-normal)" : "var(--color-semantic-label-alternative)", transition: "border-color var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out)" },
+          style: { display: "inline-flex", alignItems: "center", gap: "var(--component-input-gap)", width: "100%", height: h, padding: "0 var(--component-input-padding-x)", minWidth: full ? 0 : 200, boxSizing: "border-box", background: disabled ? "var(--color-semantic-fill-normal)" : "var(--component-input-bg)", border: `1px solid ${borderColor}`, borderRadius: "var(--component-input-radius)", boxShadow: focused || open ? "var(--component-input-focus-shadow)" : "none", cursor: disabled ? "not-allowed" : "pointer", fontFamily: "var(--font-sans)", ...fieldTypography(size), color: disabled ? "var(--color-semantic-label-disable)" : sel ? "var(--color-semantic-label-normal)" : "var(--color-semantic-label-alternative)", transition: "border-color var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out)" },
           children: [
             /* @__PURE__ */ jsx(Icon, { name: "calendar", size: 18, color: "var(--color-semantic-label-alternative)", "aria-hidden": "true" }),
             /* @__PURE__ */ jsx("span", { style: { flex: 1, textAlign: "left" }, children: formattedValue || placeholder })
@@ -107,4 +107,4 @@ function DatePicker({ value, defaultValue, onChange, isDateDisabled, minDate, ma
 export {
   DatePicker
 };
-//# sourceMappingURL=chunk-K2WVXW2U.js.map
+//# sourceMappingURL=chunk-7QGTVPMG.js.map

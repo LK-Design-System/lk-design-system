@@ -2,7 +2,7 @@
 import {
   ViewerToolbar,
   ViewerToolbarButton
-} from "./chunk-JSQT4D6M.js";
+} from "./chunk-XJ7F2G2B.js";
 import {
   VIEWER_BLOCKING_STATES,
   ViewerFrame,
@@ -199,6 +199,7 @@ function Map2DCanvas({
   maxZoom = 8,
   grid = true,
   controls = true,
+  controlSize = "sm",
   panEnabled = true,
   wheelZoom = true,
   keyboard = true,
@@ -282,6 +283,7 @@ function Map2DCanvas({
     {
       orientation: "vertical",
       appearance: appearance === "dark" ? "on-dark" : "minimal",
+      size: controlSize,
       label: "\uC9C0\uB3C4 \uBCF4\uAE30",
       "data-lk-viewport-control": "",
       children: [
@@ -360,4 +362,4 @@ function Map2DCanvas({
 export {
   Map2DCanvas
 };
-//# sourceMappingURL=chunk-RSFBBYZB.js.map
+//# sourceMappingURL=chunk-NN6ZA36A.js.map

@@ -16,6 +16,8 @@ var _chunkNOLAYI5Dcjs = require('./chunk-NOLAYI5D.cjs');
 var _react = require('react'); var _react2 = _interopRequireDefault(_react);
 var _jsxruntime = require('react/jsx-runtime');
 var ViewerToolbarAppearanceContext = _react2.default.createContext("minimal");
+var TOOLBAR_BUTTON_SIZES = { sm: 28, md: 40 };
+var ViewerToolbarSizeContext = _react2.default.createContext("sm");
 var TOOLBAR_APPEARANCES = {
   surface: {
     gap: 2,
@@ -51,6 +53,7 @@ function ViewerToolbar({
   children,
   orientation = "vertical",
   appearance = "minimal",
+  size = "sm",
   label = "\uBDF0\uC5B4 \uCEE8\uD2B8\uB864",
   style,
   onKeyDown,
@@ -58,7 +61,8 @@ function ViewerToolbar({
   ...rootProps
 }) {
   const resolvedAppearance = TOOLBAR_APPEARANCES[appearance] ? appearance : "minimal";
-  return /* @__PURE__ */ _jsxruntime.jsx.call(void 0, ViewerToolbarAppearanceContext.Provider, { value: resolvedAppearance, children: /* @__PURE__ */ _jsxruntime.jsx.call(void 0,
+  const resolvedSize = TOOLBAR_BUTTON_SIZES[size] ? size : "sm";
+  return /* @__PURE__ */ _jsxruntime.jsx.call(void 0, ViewerToolbarSizeContext.Provider, { value: resolvedSize, children: /* @__PURE__ */ _jsxruntime.jsx.call(void 0, ViewerToolbarAppearanceContext.Provider, { value: resolvedAppearance, children: /* @__PURE__ */ _jsxruntime.jsx.call(void 0,
     _chunkZHXNBK3Scjs.Toolbar,
     {
       ...rootProps,
@@ -66,6 +70,7 @@ function ViewerToolbar({
       orientation,
       itemSelector: "[data-lk-viewer-toolbar-item]",
       "data-viewer-toolbar-appearance": resolvedAppearance,
+      "data-viewer-toolbar-size": resolvedSize,
       stopNavigationPropagation: true,
       onKeyDown,
       onFocusCapture,
@@ -79,7 +84,7 @@ function ViewerToolbar({
       },
       children
     }
-  ) });
+  ) }) });
 }
 function ViewerToolbarButton({
   children,
@@ -99,6 +104,7 @@ function ViewerToolbarButton({
   onMouseLeave,
   ...buttonProps
 }) {
+  const buttonSize = _nullishCoalesce(TOOLBAR_BUTTON_SIZES[_react2.default.useContext(ViewerToolbarSizeContext)], () => ( TOOLBAR_BUTTON_SIZES.sm));
   const inferredToggle = pressed !== void 0 || active !== void 0;
   const resolvedKind = _nullishCoalesce(kind, () => ( (inferredToggle ? "toggle" : "command")));
   const commonProps = {
@@ -107,7 +113,7 @@ function ViewerToolbarButton({
     disabled,
     label,
     title: label,
-    size: 28,
+    size: buttonSize,
     tabIndex: _nullishCoalesce(tabIndex, () => ( 0)),
     "data-lk-viewer-toolbar-item": "",
     "data-lk-toolbar-key": _nullishCoalesce(buttonProps["data-lk-toolbar-key"], () => ( label)),
@@ -115,7 +121,7 @@ function ViewerToolbarButton({
     onClick,
     onMouseEnter,
     onMouseLeave,
-    style: { flex: "0 0 auto", width: 28, height: 28, padding: 0, ...style }
+    style: { flex: "0 0 auto", width: buttonSize, height: buttonSize, padding: 0, ...style }
   };
   const icon = /* @__PURE__ */ _jsxruntime.jsx.call(void 0, "span", { "aria-hidden": "true", style: { width: 16, height: 16, display: "inline-grid", placeItems: "center", flex: "0 0 auto" }, children });
   if (resolvedKind === "toggle") {
@@ -147,4 +153,4 @@ function ViewerToolbarButton({
 
 
 exports.ViewerToolbar = ViewerToolbar; exports.ViewerToolbarButton = ViewerToolbarButton;
-//# sourceMappingURL=chunk-PW7XLUAZ.cjs.map
+//# sourceMappingURL=chunk-4WUOS7OM.cjs.map

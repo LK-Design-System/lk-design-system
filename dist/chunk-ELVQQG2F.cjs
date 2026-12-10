@@ -2,7 +2,7 @@
 
 
 
-var _chunkPW7XLUAZcjs = require('./chunk-PW7XLUAZ.cjs');
+var _chunk4WUOS7OMcjs = require('./chunk-4WUOS7OM.cjs');
 
 
 
@@ -199,6 +199,7 @@ function Map2DCanvas({
   maxZoom = 8,
   grid = true,
   controls = true,
+  controlSize = "sm",
   panEnabled = true,
   wheelZoom = true,
   keyboard = true,
@@ -278,17 +279,18 @@ function Map2DCanvas({
   const centeredContent = contentOrigin === "center";
   const gridPosition = centeredContent ? `calc(50% + ${t.x}px) calc(50% + ${t.y}px)` : `${t.x}px ${t.y}px`;
   const viewerToolbar = controls ? /* @__PURE__ */ _jsxruntime.jsxs.call(void 0,
-    _chunkPW7XLUAZcjs.ViewerToolbar,
+    _chunk4WUOS7OMcjs.ViewerToolbar,
     {
       orientation: "vertical",
       appearance: appearance === "dark" ? "on-dark" : "minimal",
+      size: controlSize,
       label: "\uC9C0\uB3C4 \uBCF4\uAE30",
       "data-lk-viewport-control": "",
       children: [
-        /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkPW7XLUAZcjs.ViewerToolbarButton, { label: "\uD655\uB300", onClick: () => zoomAt(1.2), children: /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkCJUHIK6Xcjs.Icon, { name: "plus", size: 16, "aria-hidden": "true" }) }),
-        /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkPW7XLUAZcjs.ViewerToolbarButton, { label: "\uCD95\uC18C", onClick: () => zoomAt(0.8), children: /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkCJUHIK6Xcjs.Icon, { name: "minus", size: 16, "aria-hidden": "true" }) }),
-        onFit != null && /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkPW7XLUAZcjs.ViewerToolbarButton, { label: "\uC804\uCCB4 \uBCF4\uAE30", onClick: onFit, children: /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkCJUHIK6Xcjs.Icon, { name: "full", size: 16, "aria-hidden": "true" }) }),
-        /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkPW7XLUAZcjs.ViewerToolbarButton, { label: "\uBCF4\uAE30 \uCD08\uAE30\uD654", onClick: resetViewport, children: /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkCJUHIK6Xcjs.Icon, { name: "reset", size: 16, "aria-hidden": "true" }) })
+        /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunk4WUOS7OMcjs.ViewerToolbarButton, { label: "\uD655\uB300", onClick: () => zoomAt(1.2), children: /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkCJUHIK6Xcjs.Icon, { name: "plus", size: 16, "aria-hidden": "true" }) }),
+        /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunk4WUOS7OMcjs.ViewerToolbarButton, { label: "\uCD95\uC18C", onClick: () => zoomAt(0.8), children: /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkCJUHIK6Xcjs.Icon, { name: "minus", size: 16, "aria-hidden": "true" }) }),
+        onFit != null && /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunk4WUOS7OMcjs.ViewerToolbarButton, { label: "\uC804\uCCB4 \uBCF4\uAE30", onClick: onFit, children: /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkCJUHIK6Xcjs.Icon, { name: "full", size: 16, "aria-hidden": "true" }) }),
+        /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunk4WUOS7OMcjs.ViewerToolbarButton, { label: "\uBCF4\uAE30 \uCD08\uAE30\uD654", onClick: resetViewport, children: /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkCJUHIK6Xcjs.Icon, { name: "reset", size: 16, "aria-hidden": "true" }) })
       ]
     }
   ) : void 0;
@@ -360,4 +362,4 @@ function Map2DCanvas({
 
 
 exports.Map2DCanvas = Map2DCanvas;
-//# sourceMappingURL=chunk-SWZWEES3.cjs.map
+//# sourceMappingURL=chunk-ELVQQG2F.cjs.map

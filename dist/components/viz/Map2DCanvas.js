@@ -1,8 +1,8 @@
 "use client";
 import {
   Map2DCanvas
-} from "../../chunk-RSFBBYZB.js";
-import "../../chunk-JSQT4D6M.js";
+} from "../../chunk-NN6ZA36A.js";
+import "../../chunk-XJ7F2G2B.js";
 import "../../chunk-OQ6XG6EU.js";
 import "../../chunk-UHVD2NL3.js";
 import "../../chunk-NDUODUDN.js";

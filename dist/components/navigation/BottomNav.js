@@ -1,7 +1,7 @@
 "use client";
 import {
   BottomNav
-} from "../../chunk-SVEGHB7T.js";
+} from "../../chunk-UNU6PEYR.js";
 export {
   BottomNav
 };

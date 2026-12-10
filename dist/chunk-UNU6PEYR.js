@@ -16,8 +16,8 @@ function BottomNav({ items = [], value, defaultValue, onChange, renderLink, styl
     const disabled = !!o.disabled;
     const accessibleLabel = o.ariaLabel || (typeof o.label === "string" ? o.label : void 0);
     const content = /* @__PURE__ */ jsxs(React.Fragment, { children: [
-      o.icon != null && /* @__PURE__ */ jsx("span", { "aria-hidden": "true", style: { display: "inline-flex", flexShrink: 0 }, children: o.icon }),
-      /* @__PURE__ */ jsx("span", { style: { width: "100%", minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", fontFamily: "var(--font-sans)", fontSize: "var(--caption2-size)", fontWeight: active ? "var(--fw-bold)" : "var(--fw-medium)", letterSpacing: 0 }, children: o.label })
+      o.icon != null && /* @__PURE__ */ jsx("span", { "aria-hidden": "true", style: { display: "inline-flex", alignItems: "center", justifyContent: "center", flexShrink: 0, padding: "4px 16px", borderRadius: "var(--radius-pill)", background: active ? "var(--color-semantic-primary-surface-normal)" : "transparent", transition: "background var(--dur-fast) var(--ease-out)" }, children: o.icon }),
+      /* @__PURE__ */ jsx("span", { style: { width: "100%", minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", fontFamily: "var(--font-sans)", fontSize: "var(--caption1-size)", fontWeight: active ? "var(--fw-bold)" : "var(--fw-medium)", letterSpacing: 0 }, children: o.label })
     ] });
     const itemStyle = {
       flex: "1 1 0",
@@ -27,7 +27,7 @@ function BottomNav({ items = [], value, defaultValue, onChange, renderLink, styl
       alignItems: "center",
       justifyContent: "center",
       gap: 4,
-      padding: "9px 4px",
+      padding: "6px 4px",
       minHeight: 58,
       boxSizing: "border-box",
       border: "none",
@@ -36,7 +36,7 @@ function BottomNav({ items = [], value, defaultValue, onChange, renderLink, styl
       opacity: disabled ? 0.45 : 1,
       textDecoration: "none",
       textAlign: "center",
-      color: active ? "var(--color-semantic-label-normal)" : "var(--color-semantic-label-alternative)",
+      color: active ? "var(--color-semantic-primary-ink)" : "var(--color-semantic-label-alternative)",
       transition: "color var(--dur-fast) var(--ease-out)"
     };
     const activate = (event) => {
@@ -70,4 +70,4 @@ function BottomNav({ items = [], value, defaultValue, onChange, renderLink, styl
 export {
   BottomNav
 };
-//# sourceMappingURL=chunk-SVEGHB7T.js.map
+//# sourceMappingURL=chunk-UNU6PEYR.js.map
