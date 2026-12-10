@@ -994,7 +994,7 @@
         }
       },
       "path": "visual-artifacts/expression-profile/navigation-overlay--default--light--normal.png",
-      "sha256": "065cf910d9624b0bf9cc7d9c59046747af881cee947585fcfeb2ee445a652532"
+      "sha256": "68574537fb2da1a6f05dfa4d9d4c0f5975c2e4af0ffab7cc9e256cb4f63a9a4b"
     },
     {
       "name": "navigation-overlay--ops--light--normal",
@@ -1026,7 +1026,7 @@
         }
       },
       "path": "visual-artifacts/expression-profile/navigation-overlay--ops--light--normal.png",
-      "sha256": "7fab297f25d1b3d6ad61eaae49e32828d14d0375c515a0f7952061f96ca00e0c"
+      "sha256": "a1ee147b629218d38e920bc67040a28c96814e825235fefa121456cf2a93802c"
     },
     {
       "name": "navigation-overlay--default--light--320",
@@ -1122,7 +1122,7 @@
         }
       },
       "path": "visual-artifacts/expression-profile/navigation-overlay--default--dark--normal.png",
-      "sha256": "973159bf6fe8b7ab7efa48e970ebf30cf2190c9875f3c077516598895fb7a328"
+      "sha256": "a7e956f82c1cc82c0889b252d9793341a622893272dac47dc45cfb8efcc76b2c"
     },
     {
       "name": "navigation-overlay--ops--dark--normal",
