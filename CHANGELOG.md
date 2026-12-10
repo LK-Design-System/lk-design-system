@@ -2,6 +2,12 @@
 
 All notable package-facing changes are recorded here. The package follows semantic versioning once external publication is enabled; while `private: true` remains in effect, each release candidate must still maintain the current-version section.
 
+## 0.4.25 - 2026-12-10
+
+Paired Robotics release: `0.1.0-rc.53` (unchanged).
+
+- `Banner` 제목 줄 높이를 `--body2-reading-line`(24px)으로 고정하고, 동작 칸도 그 높이로 둬 버튼을 줄 가운데에 놓았습니다. 전에는 28px 글자 버튼이 줄을 키워, 한 줄 띠에서 아이콘·제목은 위로, 동작 버튼은 아래로 치우쳤습니다(띠 가운데에서 2.5px 위, 0.5px 아래). 한 줄 띠 높이는 57px에서 52px가 됩니다.
+
 ## 0.4.24 - 2026-12-10
 
 Paired Robotics release: `0.1.0-rc.53` (unchanged).
