@@ -74,6 +74,7 @@
 
 ## Behavior and interaction
 
+- 포함: pan/zoom transform, optional grid, local zoom/reset controls, optional delegated fit command, zoom/status readout, controlled/uncontrolled viewport state.
 - NVIDIA Omniverse viewport navigation: pointer 중심 navigation과 viewport-local camera controls를 기준으로 삼았습니다.
 
 ## 정량 규칙
@@ -83,7 +84,7 @@
 | 명시 규칙 1 | 기본 contentOrigin="top-left"는 일반 이미지, SVG, canvas의 (0, 0)을 viewport 좌상단에 놓습니다. contentOrigin="center"는 세계 좌표 원점을 화면 중심에 두는 renderer를 위한 저수준 호환 계약이지만 현재 고정 LDS Robotics·LDS3D source에는 직접 소비가 없으므로 공개 사용 변형으로 권장하지 않습니다. LDS Robotics Navigation은 NavigationCoordinateBoundary와 명시적인 svgOrigin을 사용합니다. |
 | 명시 규칙 2 | 줌 배율은 minZoom(기본 0.25)–maxZoom(기본 8) 사이로 clamp되며 휠·키보드·컨트롤 모든 입력 경로에 동일하게 적용됩니다. 픽셀 지도가 깨지는 배율이나 의미 없는 축소를 막을 때만 범위를 좁히고, 두 값이 곧 컨트롤의 disabled 경계가 됩니다. |
 | 명시 규칙 3 | 키보드 shortcut은 viewport 자체에 포커스했을 때만 동작합니다: +/- 줌, 0 초기화, 방향키 팬, Shift+방향키 큰 폭 팬. Toolbar, input, slider 등 자식 컨트롤의 방향키는 가로채지 않습니다. keyboard={false}는 이 shortcut과 viewport의 tab stop을 함께 제거하므로, 앱이 자체 키보드 pan/zoom 대안을 제공할 때만 끕니다. |
-| 명시 규칙 4 | label(기본 2D 맵 캔버스)은 region의 접근 가능한 이름입니다. 한 화면에 viewport가 여럿이면 소스가 드러나는 이름(1층 점유 지도)으로 반드시 구분합니다. |
+| 명시 규칙 4 | controlSize는 built-in 줌 컨트롤 크기입니다. 기본 sm은 조밀한 데스크톱용 28px, md는 손가락으로 누르는 터치 화면용 40px입니다. ViewerToolbar의 size로 그대로 전달됩니다. |
 
 ## Responsive
 

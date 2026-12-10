@@ -23,6 +23,7 @@
 - 키보드 shortcut은 viewport 자체에 포커스했을 때만 동작합니다: `+`/`-` 줌, `0` 초기화, 방향키 팬, `Shift+방향키` 큰 폭 팬. Toolbar, input, slider 등 자식 컨트롤의 방향키는 가로채지 않습니다. `keyboard={false}`는 이 shortcut과 viewport의 tab stop을 함께 제거하므로, 앱이 자체 키보드 pan/zoom 대안을 제공할 때만 끕니다.
 - button, link, input, slider 등 interactive descendant에서 시작한 pointer/wheel 입력도 pan·zoom으로 재처리하지 않습니다.
 - `defaultViewport`는 초기값인 동시에 **보기 초기화**가 복귀할 값입니다. `viewport` + `onViewportChange`로 제어형 사용도 지원합니다.
+- `controlSize`는 built-in 줌 컨트롤 크기입니다. 기본 `sm`은 조밀한 데스크톱용 28px, `md`는 손가락으로 누르는 터치 화면용 40px입니다. `ViewerToolbar`의 `size`로 그대로 전달됩니다.
 - `onFit`을 제공하면 built-in toolbar에 **전체 보기** command가 추가됩니다. bounds 계산은 앱/renderer가 소유하고 callback에서 제어형 viewport를 갱신합니다. `toolbar`를 제공하면 built-in toolbar를 명시적으로 대체합니다.
 - Built-in 지도 도구도 공통 Viewer edge grammar를 따릅니다. `source`는 좌상단, 세로 줌·fit·reset 도구는 우상단, 현재 배율 또는 제품 상태는 좌하단에 두며 지도만의 별도 하단 toolbar chrome을 만들지 않습니다.
 - `onWheel`은 pointer-focal zoom에 필요한 non-passive native `WheelEvent` callback입니다. React SyntheticEvent 전용 API를 가정하지 않습니다.

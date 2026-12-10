@@ -65,7 +65,7 @@
 | Subject | Rule |
 | --- | --- |
 | 명시 규칙 1 | Toolbar의 children은 ViewerToolbarButton 컨트롤 목록입니다. roving focus는 enabled 버튼만 등록하므로, 임의 컴포넌트를 끼워 넣으면 키보드 시퀀스에서 제외됩니다 — 다른 형태의 컨트롤이 필요하면 toolbar 밖에서 조합합니다. 버튼 쪽 children은 16px 아이콘 glyph 슬롯입니다. |
-| 명시 규칙 2 | ViewerToolbarButton은 icon-only control이므로 label이 필수이며 icon은 16px, control은 조밀한 데스크톱 viewport chrome에 맞춘 28px입니다. |
+| 명시 규칙 2 | ViewerToolbarButton은 icon-only control이므로 label이 필수이며 icon은 16px, control은 조밀한 데스크톱 viewport chrome에 맞춘 28px입니다. 터치 화면에서는 ViewerToolbar에 size="md"를 주면 툴바 안 모든 버튼이 40px가 됩니다(기본 size="sm"). |
 | 명시 규칙 3 | appearance="minimal"만 outer chrome 없이 2px 간격의 flat control을 배치합니다. surface와 on-dark는 2px outer inset과 2px control gap을 가진 grouped surface를 소유합니다. 세 appearance 모두 기본 command/toggle 버튼은 transparent이며 hover·focus·pressed 또는 선택된 toggle에서만 개별 면이 나타납니다. |
 | 명시 규칙 4 | ViewerFrame 안에서 surface와 on-dark ViewerToolbar는 자체 grouped surface를 유지하고, 프레임의 data-viewer-control-shelf는 투명한 배치 래퍼로 동작합니다. minimal이나 사용자 정의 toolbar에는 프레임 shelf가 같은 2px inset의 배경·테두리를 제공하므로 chrome이 중첩되거나 페이지마다 여백이 달라지지 않습니다. |
 | --color-semantic-background-elevated-normal | light: #FFFFFF; dark: #212225 |

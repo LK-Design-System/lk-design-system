@@ -46975,6 +46975,7 @@
         }
       ],
       "behavior": [
+        "포함: pan/zoom transform, optional grid, local zoom/reset controls, optional delegated fit command, zoom/status readout, controlled/uncontrolled viewport state.",
         "NVIDIA Omniverse viewport navigation: pointer 중심 navigation과 viewport-local camera controls를 기준으로 삼았습니다."
       ],
       "quantitativeRules": [
@@ -46992,7 +46993,7 @@
         },
         {
           "subject": "명시 규칙 4",
-          "rule": "label(기본 2D 맵 캔버스)은 region의 접근 가능한 이름입니다. 한 화면에 viewport가 여럿이면 소스가 드러나는 이름(1층 점유 지도)으로 반드시 구분합니다."
+          "rule": "controlSize는 built-in 줌 컨트롤 크기입니다. 기본 sm은 조밀한 데스크톱용 28px, md는 손가락으로 누르는 터치 화면용 40px입니다. ViewerToolbar의 size로 그대로 전달됩니다."
         }
       ],
       "responsive": [
@@ -48296,7 +48297,7 @@
         },
         {
           "subject": "명시 규칙 2",
-          "rule": "ViewerToolbarButton은 icon-only control이므로 label이 필수이며 icon은 16px, control은 조밀한 데스크톱 viewport chrome에 맞춘 28px입니다."
+          "rule": "ViewerToolbarButton은 icon-only control이므로 label이 필수이며 icon은 16px, control은 조밀한 데스크톱 viewport chrome에 맞춘 28px입니다. 터치 화면에서는 ViewerToolbar에 size=\"md\"를 주면 툴바 안 모든 버튼이 40px가 됩니다(기본 size=\"sm\")."
         },
         {
           "subject": "명시 규칙 3",

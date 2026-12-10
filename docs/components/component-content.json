@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceFingerprint": "410eda8da852159ea6f22620df258e36034849f1e1b230288fd8e876f8cd82cd",
+  "sourceFingerprint": "39696ab12852cd558d97356ec3e4f06168a3d8dd037109f20ef84b83f3933db0",
   "completionCriteria": [
     "purpose-and-selection",
     "anatomy",
@@ -34117,7 +34117,7 @@
           "url": "https://www.w3.org/WAI/ARIA/apg/patterns/toolbar/"
         }
       ],
-      "promptSha256": "dd564513d5032509f909bf55f143c7cea286988fa71d355b5c90cd00d8f01c23"
+      "promptSha256": "393d4944b9ea8473cd46eaad8523f7039540c41b3a07d31f9719ebf48127a8be"
     },
     {
       "id": "scene3-dframe",
@@ -35655,7 +35655,7 @@
           "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html"
         }
       ],
-      "promptSha256": "d905c6860ef592f8371f2ae3d5f45f18a117c8a388211be5071c8da01c129879"
+      "promptSha256": "33bda1401f52e1534773448817f073b5a8eed282019c967b2532e28b02ef6957"
     }
   ],
   "guides": [
@@ -87386,6 +87386,7 @@
         }
       ],
       "behavior": [
+        "포함: pan/zoom transform, optional grid, local zoom/reset controls, optional delegated fit command, zoom/status readout, controlled/uncontrolled viewport state.",
         "NVIDIA Omniverse viewport navigation: pointer 중심 navigation과 viewport-local camera controls를 기준으로 삼았습니다."
       ],
       "quantitativeRules": [
@@ -87403,7 +87404,7 @@
         },
         {
           "subject": "명시 규칙 4",
-          "rule": "label(기본 2D 맵 캔버스)은 region의 접근 가능한 이름입니다. 한 화면에 viewport가 여럿이면 소스가 드러나는 이름(1층 점유 지도)으로 반드시 구분합니다."
+          "rule": "controlSize는 built-in 줌 컨트롤 크기입니다. 기본 sm은 조밀한 데스크톱용 28px, md는 손가락으로 누르는 터치 화면용 40px입니다. ViewerToolbar의 size로 그대로 전달됩니다."
         }
       ],
       "responsive": [
@@ -88854,7 +88855,7 @@
         },
         {
           "subject": "명시 규칙 2",
-          "rule": "ViewerToolbarButton은 icon-only control이므로 label이 필수이며 icon은 16px, control은 조밀한 데스크톱 viewport chrome에 맞춘 28px입니다."
+          "rule": "ViewerToolbarButton은 icon-only control이므로 label이 필수이며 icon은 16px, control은 조밀한 데스크톱 viewport chrome에 맞춘 28px입니다. 터치 화면에서는 ViewerToolbar에 size=\"md\"를 주면 툴바 안 모든 버튼이 40px가 됩니다(기본 size=\"sm\")."
         },
         {
           "subject": "명시 규칙 3",
