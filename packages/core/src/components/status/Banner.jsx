@@ -4,10 +4,10 @@ import { normalizeStatusTone, statusToneStyle } from './status-presentation.js';
 
 const BANNER_STYLES = `
 @container lds-banner (max-width: 400px) {
-  .lk-banner__content {
+  .lk-banner__content:has(.lk-banner__body) {
     grid-template-columns: minmax(0, 1fr) !important;
   }
-  .lk-banner__action {
+  .lk-banner__content:has(.lk-banner__body) .lk-banner__action {
     justify-self: start;
   }
 }

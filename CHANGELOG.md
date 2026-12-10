@@ -2,6 +2,12 @@
 
 All notable package-facing changes are recorded here. The package follows semantic versioning once external publication is enabled; while `private: true` remains in effect, each release candidate must still maintain the current-version section.
 
+## 0.4.26 - 2026-12-10
+
+Paired Robotics release: `0.1.0-rc.53` (unchanged).
+
+- 좁은 폭(400px 이하)에서 `Banner`가 동작 버튼을 메시지 아래로 내리는 것을 본문(children)이 있을 때만으로 줄였습니다. 제목 한 줄 띠는 버튼을 옆에 둬 한 줄을 지킵니다. 전에는 폰에서 제목이 다 들어가도 버튼 때문에 띠가 두 줄(84px)이 됐습니다. 본문이 있는 띠는 그대로입니다.
+
 ## 0.4.25 - 2026-12-10
 
 Paired Robotics release: `0.1.0-rc.53` (unchanged).
