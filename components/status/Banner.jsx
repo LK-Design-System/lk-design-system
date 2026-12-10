@@ -80,14 +80,17 @@ export function Banner({ tone = 'signal', variant = 'standalone', title, childre
         }}
       >
         <div data-slot="message" className="lk-banner__message" style={{ minWidth: 0 }}>
-          {title != null && <div data-slot="title" className="lk-banner__title" style={{ fontSize: 'var(--body2-size)', fontWeight: 'var(--fw-bold)', letterSpacing: 0, color: 'var(--color-semantic-label-normal)', marginBottom: children != null ? 3 : 0 }}>{title}</div>}
+          {/* 제목 줄 높이를 고정한다(24px). 아이콘(20px, 위 2px)과 동작 칸이 이 줄의 가운데에 맞춘다. */}
+          {title != null && <div data-slot="title" className="lk-banner__title" style={{ fontSize: 'var(--body2-size)', lineHeight: 'var(--body2-reading-line)', fontWeight: 'var(--fw-bold)', letterSpacing: 0, color: 'var(--color-semantic-label-normal)', marginBottom: children != null ? 3 : 0 }}>{title}</div>}
           {children != null && <div data-slot="body" className="lk-banner__body" style={{ fontSize: 'var(--label1-size)', lineHeight: 1.6, color: 'var(--color-semantic-label-neutral)', wordBreak: 'keep-all' }}>{children}</div>}
         </div>
         {action != null && (
           <div
             data-slot="action"
             className="lk-banner__action"
-            style={{ minWidth: 0, maxWidth: '100%', color: t.foreground, overflowWrap: 'anywhere' }}
+            // 동작 칸은 제목 줄과 같은 높이로 두고 그 가운데에 버튼을 놓는다. 28px 글자 버튼이 줄을 키워
+            // 제목·아이콘만 위로 치우치던 문제를 막는다(버튼은 위아래로 2px씩 칸 밖으로 나온다).
+            style={{ minWidth: 0, maxWidth: '100%', height: 'var(--body2-reading-line)', display: 'flex', alignItems: 'center', color: t.foreground, overflowWrap: 'anywhere' }}
           >
             {action}
           </div>
