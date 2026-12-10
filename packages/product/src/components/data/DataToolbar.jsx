@@ -322,7 +322,9 @@ export const DataToolbar = React.forwardRef(function DataToolbar({
           density="compact"
           width={420}
           style={{ width: 'min(420px, 100vw)', maxWidth: '100vw' }}
-          bodyStyle={{ padding: 'var(--space-5)' }}
+          // 본문 좌우 여백은 Drawer 기본(제목·버튼 줄과 같은 토큰)을 따른다. 필터 칸은 짧아 스크롤바 자리를
+          // 미리 비워 두지 않는다(비워 두면 칸 오른쪽 끝이 아래 버튼보다 스크롤바 폭만큼 안쪽에서 끝난다).
+          bodyStyle={{ scrollbarGutter: 'auto' }}
           footer={(
             <Button type="button" full onClick={() => setFilterPanelOpen(false)}>
               {filterCloseLabel}
