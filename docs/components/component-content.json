@@ -10708,8 +10708,7 @@
         "--fw-medium",
         "--label2-line",
         "--control-h-sm",
-        "--component-input-height",
-        "--space-5"
+        "--component-input-height"
       ],
       "externalReferences": [
         {
@@ -66067,8 +66066,7 @@
         "--space-1",
         "--space-1-5",
         "--space-2",
-        "--space-3",
-        "--space-5"
+        "--space-3"
       ],
       "apiLinks": [
         "components/data/DataToolbar.jsx",

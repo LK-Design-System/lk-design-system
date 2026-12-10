@@ -180,7 +180,6 @@
 - `--space-1-5`
 - `--space-2`
 - `--space-3`
-- `--space-5`
 
 ### Source contracts
 

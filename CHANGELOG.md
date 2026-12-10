@@ -2,7 +2,9 @@
 
 All notable package-facing changes are recorded here. The package follows semantic versioning once external publication is enabled; while `private: true` remains in effect, each release candidate must still maintain the current-version section.
 
-## Unreleased
+## 0.4.22 - 2026-12-10
+
+Paired Robotics release: `0.1.0-rc.53` (unchanged).
 
 - `DataToolbar` 필터 창(좁은 화면의 Drawer) 본문 여백을 Drawer 기본 토큰으로 되돌렸습니다. 전에는 본문만 20px(`--space-5`)로 고정되고 스크롤바 자리까지 비워 둬, 칸들이 제목·완료 버튼보다 왼쪽 4px, 오른쪽 19px 안쪽에서 끝났습니다.
 
