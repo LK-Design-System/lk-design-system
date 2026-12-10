@@ -4,7 +4,7 @@ import {
 } from "./chunk-CZECLAN2.js";
 import {
   ResourceState
-} from "./chunk-M5QSWXJJ.js";
+} from "./chunk-6GMNTYXW.js";
 import {
   componentVars,
   partClassName,
@@ -154,4 +154,4 @@ var DataCollectionPanel = React.forwardRef(function DataCollectionPanel2({
 export {
   DataCollectionPanel
 };
-//# sourceMappingURL=chunk-POUKX6SN.js.map
+//# sourceMappingURL=chunk-J2NRH2AA.js.map

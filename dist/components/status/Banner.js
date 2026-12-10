@@ -1,7 +1,7 @@
 "use client";
 import {
   Banner
-} from "../../chunk-NS6T54Z6.js";
+} from "../../chunk-SOIXRKKE.js";
 import "../../chunk-L2ZEGNVF.js";
 import "../../chunk-SCAFBDKP.js";
 export {
