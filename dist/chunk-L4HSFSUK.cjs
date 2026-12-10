@@ -84,7 +84,7 @@ function Banner({ tone = "signal", variant = "standalone", title, children, acti
             },
             children: [
               /* @__PURE__ */ _jsxruntime.jsxs.call(void 0, "div", { "data-slot": "message", className: "lk-banner__message", style: { minWidth: 0 }, children: [
-                title != null && /* @__PURE__ */ _jsxruntime.jsx.call(void 0, "div", { "data-slot": "title", className: "lk-banner__title", style: { fontSize: "var(--body2-size)", fontWeight: "var(--fw-bold)", letterSpacing: 0, color: "var(--color-semantic-label-normal)", marginBottom: children != null ? 3 : 0 }, children: title }),
+                title != null && /* @__PURE__ */ _jsxruntime.jsx.call(void 0, "div", { "data-slot": "title", className: "lk-banner__title", style: { fontSize: "var(--body2-size)", lineHeight: "var(--body2-reading-line)", fontWeight: "var(--fw-bold)", letterSpacing: 0, color: "var(--color-semantic-label-normal)", marginBottom: children != null ? 3 : 0 }, children: title }),
                 children != null && /* @__PURE__ */ _jsxruntime.jsx.call(void 0, "div", { "data-slot": "body", className: "lk-banner__body", style: { fontSize: "var(--label1-size)", lineHeight: 1.6, color: "var(--color-semantic-label-neutral)", wordBreak: "keep-all" }, children })
               ] }),
               action != null && /* @__PURE__ */ _jsxruntime.jsx.call(void 0,
@@ -92,7 +92,7 @@ function Banner({ tone = "signal", variant = "standalone", title, children, acti
                 {
                   "data-slot": "action",
                   className: "lk-banner__action",
-                  style: { minWidth: 0, maxWidth: "100%", color: t.foreground, overflowWrap: "anywhere" },
+                  style: { minWidth: 0, maxWidth: "100%", height: "var(--body2-reading-line)", display: "flex", alignItems: "center", color: t.foreground, overflowWrap: "anywhere" },
                   children: action
                 }
               )
@@ -108,4 +108,4 @@ function Banner({ tone = "signal", variant = "standalone", title, children, acti
 
 
 exports.Banner = Banner;
-//# sourceMappingURL=chunk-EIEAMS7R.cjs.map
+//# sourceMappingURL=chunk-L4HSFSUK.cjs.map

@@ -1,29 +1,29 @@
-"use strict";Object.defineProperty(exports, "__esModule", {value: true}); function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; } function _nullishCoalesce(lhs, rhsFn) { if (lhs != null) { return lhs; } else { return rhsFn(); } } function _optionalChain(ops) { let lastAccessLHS = undefined; let value = ops[0]; let i = 1; while (i < ops.length) { const op = ops[i]; const fn = ops[i + 1]; i += 2; if ((op === 'optionalAccess' || op === 'optionalCall') && value == null) { return undefined; } if (op === 'access' || op === 'optionalAccess') { lastAccessLHS = value; value = fn(value); } else if (op === 'call' || op === 'optionalCall') { value = fn((...args) => value.call(lastAccessLHS, ...args)); lastAccessLHS = undefined; } } return value; }"use client";
-
-
-var _chunkTAUPYJRFcjs = require('./chunk-TAUPYJRF.cjs');
-
-
-var _chunkUBWNKTJCcjs = require('./chunk-UBWNKTJC.cjs');
-
-
-var _chunkCRYFD2LAcjs = require('./chunk-CRYFD2LA.cjs');
-
-
-var _chunkXLRNY734cjs = require('./chunk-XLRNY734.cjs');
-
-
-var _chunkFVKNVVOIcjs = require('./chunk-FVKNVVOI.cjs');
-
-
-var _chunkMEKHRWQKcjs = require('./chunk-MEKHRWQK.cjs');
-
-
-var _chunkV2N47AGDcjs = require('./chunk-V2N47AGD.cjs');
+"use client";
+import {
+  ShellPanelContext
+} from "./chunk-JCKLJY45.js";
+import {
+  ResourceState
+} from "./chunk-M5QSWXJJ.js";
+import {
+  TextButton
+} from "./chunk-V63MSAGY.js";
+import {
+  Skeleton
+} from "./chunk-2355T5DN.js";
+import {
+  DropdownMenu
+} from "./chunk-JFQOAJSW.js";
+import {
+  IconButton
+} from "./chunk-Z5D4LZIN.js";
+import {
+  Icon
+} from "./chunk-SCAFBDKP.js";
 
 // components/communication/ConversationList.jsx
-var _react = require('react'); var _react2 = _interopRequireDefault(_react);
-var _jsxruntime = require('react/jsx-runtime');
+import React from "react";
+import { jsx, jsxs } from "react/jsx-runtime";
 var CONVERSATION_LIST_STYLES = `
   .lk-conversation-list__row{position:relative;display:flex;align-items:center;gap:var(--space-1);min-height:var(--component-conversation-list-row-height);padding-inline-end:var(--space-1);border-radius:var(--radius-lg);background:transparent;transition:background var(--dur-fast) var(--ease-out)}
   .lk-conversation-list__row:hover{background:var(--component-conversation-list-hover-surface)}
@@ -77,35 +77,35 @@ function ConversationList({
   "aria-labelledby": ariaLabelledBy,
   ...rest
 }) {
-  const panel = _react2.default.useContext(_chunkTAUPYJRFcjs.ShellPanelContext);
-  const generatedId = _react2.default.useId().replace(/:/g, "");
-  const labelledBy = ariaLabel ? void 0 : _nullishCoalesce(ariaLabelledBy, () => ( _optionalChain([panel, 'optionalAccess', _ => _.titleId])));
+  const panel = React.useContext(ShellPanelContext);
+  const generatedId = React.useId().replace(/:/g, "");
+  const labelledBy = ariaLabel ? void 0 : ariaLabelledBy ?? panel?.titleId;
   const HeadingTag = `h${Math.min(6, Math.max(1, Number(headingLevel) || 3))}`;
-  const itemCount = groups.reduce((total, group) => total + (_optionalChain([group, 'access', _2 => _2.items, 'optionalAccess', _3 => _3.length]) || 0), 0);
+  const itemCount = groups.reduce((total, group) => total + (group.items?.length || 0), 0);
   let body;
   if (loading && itemCount === 0) {
-    body = /* @__PURE__ */ _jsxruntime.jsx.call(void 0, "div", { "data-slot": "loading", "aria-busy": "true", style: { display: "grid", gap: "var(--space-2)", padding: "var(--space-2) var(--space-3)" }, children: [0, 1, 2, 3].map((index) => /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkXLRNY734cjs.Skeleton, { variant: "text", length: index % 2 ? "75%" : "100%" }, index)) });
+    body = /* @__PURE__ */ jsx("div", { "data-slot": "loading", "aria-busy": "true", style: { display: "grid", gap: "var(--space-2)", padding: "var(--space-2) var(--space-3)" }, children: [0, 1, 2, 3].map((index) => /* @__PURE__ */ jsx(Skeleton, { variant: "text", length: index % 2 ? "75%" : "100%" }, index)) });
   } else if (error != null && itemCount === 0) {
-    body = /* @__PURE__ */ _jsxruntime.jsx.call(void 0,
-      _chunkUBWNKTJCcjs.ResourceState,
+    body = /* @__PURE__ */ jsx(
+      ResourceState,
       {
         "data-slot": "error",
         state: "error",
         messageVariant: "embedded",
         headingLevel: Math.min(6, Number(headingLevel) || 3),
         description: error === true ? void 0 : error,
-        action: onRetry ? /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkCRYFD2LAcjs.TextButton, { size: "sm", onClick: onRetry, children: retryLabel }) : void 0
+        action: onRetry ? /* @__PURE__ */ jsx(TextButton, { size: "sm", onClick: onRetry, children: retryLabel }) : void 0
       }
     );
   } else if (itemCount === 0) {
-    body = /* @__PURE__ */ _jsxruntime.jsx.call(void 0, "p", { "data-slot": "empty", style: { margin: 0, padding: "var(--space-2) var(--space-3)", color: "var(--component-conversation-list-muted-foreground)", fontSize: "var(--label1-size)", lineHeight: "var(--label1-line)" }, children: emptyLabel });
+    body = /* @__PURE__ */ jsx("p", { "data-slot": "empty", style: { margin: 0, padding: "var(--space-2) var(--space-3)", color: "var(--component-conversation-list-muted-foreground)", fontSize: "var(--label1-size)", lineHeight: "var(--label1-line)" }, children: emptyLabel });
   } else {
-    body = groups.filter((group) => _optionalChain([group, 'access', _4 => _4.items, 'optionalAccess', _5 => _5.length])).map((group) => {
+    body = groups.filter((group) => group.items?.length).map((group) => {
       const headingId = `lk-conversation-group-${generatedId}-${group.id}`;
-      return /* @__PURE__ */ _jsxruntime.jsxs.call(void 0, "section", { "data-slot": "group", "aria-labelledby": headingId, style: { display: "grid", gridTemplateColumns: "minmax(0, 1fr)", gap: "var(--space-0-5)", minWidth: 0 }, children: [
-        /* @__PURE__ */ _jsxruntime.jsx.call(void 0, HeadingTag, { id: headingId, "data-slot": "groupHeading", style: { margin: 0, padding: "var(--space-3) var(--space-3) var(--space-1)", fontSize: "var(--label2-size)", lineHeight: "var(--label2-line)", fontWeight: "var(--fw-medium)", letterSpacing: 0, color: "var(--component-conversation-list-group-foreground)" }, children: group.label }),
-        /* @__PURE__ */ _jsxruntime.jsx.call(void 0, "ul", { role: "list", style: { display: "grid", gridTemplateColumns: "minmax(0, 1fr)", gap: "var(--space-0-5)", margin: 0, padding: 0, listStyle: "none", minWidth: 0 }, children: group.items.map((item) => {
-          const current = _nullishCoalesce(item.current, () => ( (currentId != null && item.id === currentId)));
+      return /* @__PURE__ */ jsxs("section", { "data-slot": "group", "aria-labelledby": headingId, style: { display: "grid", gridTemplateColumns: "minmax(0, 1fr)", gap: "var(--space-0-5)", minWidth: 0 }, children: [
+        /* @__PURE__ */ jsx(HeadingTag, { id: headingId, "data-slot": "groupHeading", style: { margin: 0, padding: "var(--space-3) var(--space-3) var(--space-1)", fontSize: "var(--label2-size)", lineHeight: "var(--label2-line)", fontWeight: "var(--fw-medium)", letterSpacing: 0, color: "var(--component-conversation-list-group-foreground)" }, children: group.label }),
+        /* @__PURE__ */ jsx("ul", { role: "list", style: { display: "grid", gridTemplateColumns: "minmax(0, 1fr)", gap: "var(--space-0-5)", margin: 0, padding: 0, listStyle: "none", minWidth: 0 }, children: group.items.map((item) => {
+          const current = item.current ?? (currentId != null && item.id === currentId);
           const linkProps = {
             className: "lk-conversation-list__link",
             "data-slot": "link",
@@ -113,22 +113,22 @@ function ConversationList({
             title: typeof item.title === "string" ? item.title : void 0,
             "aria-current": current ? "page" : void 0,
             onClick: item.onClick,
-            children: /* @__PURE__ */ _jsxruntime.jsx.call(void 0, "span", { className: "lk-conversation-list__title", children: item.title })
+            children: /* @__PURE__ */ jsx("span", { className: "lk-conversation-list__title", children: item.title })
           };
           const actions = typeof itemActions === "function" ? itemActions(item) : itemActions;
-          return /* @__PURE__ */ _jsxruntime.jsxs.call(void 0, "li", { className: "lk-conversation-list__row", "data-slot": "row", "data-current": current ? "true" : void 0, children: [
-            renderLink ? renderLink(item, linkProps) : /* @__PURE__ */ _jsxruntime.jsx.call(void 0, "a", { ...linkProps }),
-            _optionalChain([actions, 'optionalAccess', _6 => _6.length]) > 0 && /* @__PURE__ */ _jsxruntime.jsx.call(void 0, "span", { className: "lk-conversation-list__action", "data-slot": "rowAction", children: /* @__PURE__ */ _jsxruntime.jsx.call(void 0,
-              _chunkFVKNVVOIcjs.DropdownMenu,
+          return /* @__PURE__ */ jsxs("li", { className: "lk-conversation-list__row", "data-slot": "row", "data-current": current ? "true" : void 0, children: [
+            renderLink ? renderLink(item, linkProps) : /* @__PURE__ */ jsx("a", { ...linkProps }),
+            actions?.length > 0 && /* @__PURE__ */ jsx("span", { className: "lk-conversation-list__action", "data-slot": "rowAction", children: /* @__PURE__ */ jsx(
+              DropdownMenu,
               {
                 align: "right",
-                trigger: /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkMEKHRWQKcjs.IconButton, { variant: "plain", size: "xs", round: false, label: moreLabel(item), style: titleLines === 2 ? { width: "calc(var(--space-10) + var(--space-1))", height: "calc(var(--space-10) + var(--space-1))" } : void 0, children: /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkV2N47AGDcjs.Icon, { name: "more-horizontal", size: 16, "aria-hidden": "true" }) }),
+                trigger: /* @__PURE__ */ jsx(IconButton, { variant: "plain", size: "xs", round: false, label: moreLabel(item), style: titleLines === 2 ? { width: "calc(var(--space-10) + var(--space-1))", height: "calc(var(--space-10) + var(--space-1))" } : void 0, children: /* @__PURE__ */ jsx(Icon, { name: "more-horizontal", size: 16, "aria-hidden": "true" }) }),
                 items: actions.map((action) => action.divider ? { divider: true } : {
                   label: action.label,
                   icon: action.icon,
                   danger: action.danger,
                   disabled: action.disabled,
-                  onClick: () => _optionalChain([onItemAction, 'optionalCall', _7 => _7(action.id, item)])
+                  onClick: () => onItemAction?.(action.id, item)
                 })
               }
             ) })
@@ -137,7 +137,7 @@ function ConversationList({
       ] }, group.id);
     });
   }
-  return /* @__PURE__ */ _jsxruntime.jsxs.call(void 0,
+  return /* @__PURE__ */ jsxs(
     "nav",
     {
       "aria-label": ariaLabel,
@@ -148,15 +148,15 @@ function ConversationList({
       style: { display: "grid", gridTemplateColumns: "minmax(0, 1fr)", gap: "var(--space-1)", minWidth: 0, fontFamily: "var(--font-sans)", ...style },
       ...rest,
       children: [
-        /* @__PURE__ */ _jsxruntime.jsx.call(void 0, "style", { children: CONVERSATION_LIST_STYLES }),
+        /* @__PURE__ */ jsx("style", { children: CONVERSATION_LIST_STYLES }),
         body,
-        hasMore && itemCount > 0 && /* @__PURE__ */ _jsxruntime.jsx.call(void 0, "div", { "data-slot": "loadMore", style: { padding: "var(--space-2) var(--space-3)" }, children: /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkCRYFD2LAcjs.TextButton, { size: "sm", onClick: onLoadMore, disabled: loadingMore, "aria-busy": loadingMore || void 0, children: loadMoreLabel }) })
+        hasMore && itemCount > 0 && /* @__PURE__ */ jsx("div", { "data-slot": "loadMore", style: { padding: "var(--space-2) var(--space-3)" }, children: /* @__PURE__ */ jsx(TextButton, { size: "sm", onClick: onLoadMore, disabled: loadingMore, "aria-busy": loadingMore || void 0, children: loadMoreLabel }) })
       ]
     }
   );
 }
 
-
-
-exports.ConversationList = ConversationList;
-//# sourceMappingURL=chunk-RBKKHQIY.cjs.map
+export {
+  ConversationList
+};
+//# sourceMappingURL=chunk-IXPNLSKQ.js.map

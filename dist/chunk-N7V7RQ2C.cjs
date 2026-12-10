@@ -1,7 +1,7 @@
 "use strict";Object.defineProperty(exports, "__esModule", {value: true}); function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; } function _nullishCoalesce(lhs, rhsFn) { if (lhs != null) { return lhs; } else { return rhsFn(); } }"use client";
 
 
-var _chunkEIEAMS7Rcjs = require('./chunk-EIEAMS7R.cjs');
+var _chunkL4HSFSUKcjs = require('./chunk-L4HSFSUK.cjs');
 
 
 var _chunkEJUEMSN7cjs = require('./chunk-EJUEMSN7.cjs');
@@ -138,7 +138,7 @@ function ResourceState({
       children: [
         /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunk677EM4M2cjs.VisuallyHidden, { role: "status", "aria-live": "polite", "aria-atomic": "true", children: resolvedState !== "ready" && !assertive ? `${resolvedTitle}${resolvedDescription ? `. ${resolvedDescription}` : ""}` : "" }),
         preservesContent && /* @__PURE__ */ _jsxruntime.jsx.call(void 0,
-          _chunkEIEAMS7Rcjs.Banner,
+          _chunkL4HSFSUKcjs.Banner,
           {
             "data-resource-state-message": "",
             role: void 0,
@@ -198,4 +198,4 @@ function ResourceState({
 
 
 exports.ResourceState = ResourceState;
-//# sourceMappingURL=chunk-UBWNKTJC.cjs.map
+//# sourceMappingURL=chunk-N7V7RQ2C.cjs.map

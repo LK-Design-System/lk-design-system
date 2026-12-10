@@ -4,7 +4,7 @@
 var _chunkPZJKWUS7cjs = require('./chunk-PZJKWUS7.cjs');
 
 
-var _chunkUBWNKTJCcjs = require('./chunk-UBWNKTJC.cjs');
+var _chunkN7V7RQ2Ccjs = require('./chunk-N7V7RQ2C.cjs');
 
 
 
@@ -105,7 +105,7 @@ var DataCollectionPanel = _react2.default.forwardRef(function DataCollectionPane
             "data-slot": "state",
             className: _chunkGWMGPLNWcjs.partClassName.call(void 0, classNames, "state", "lk-data-collection-panel__state") || void 0,
             style: { minWidth: 0, ..._chunkGWMGPLNWcjs.partStyle.call(void 0, styles, "state") },
-            children: /* @__PURE__ */ _jsxruntime.jsxs.call(void 0, _chunkUBWNKTJCcjs.ResourceState, { ...resolvedResourceState, state, messageVariant: "embedded", children: [
+            children: /* @__PURE__ */ _jsxruntime.jsxs.call(void 0, _chunkN7V7RQ2Ccjs.ResourceState, { ...resolvedResourceState, state, messageVariant: "embedded", children: [
               hasWideContent && /* @__PURE__ */ _jsxruntime.jsx.call(void 0,
                 "div",
                 {
@@ -154,4 +154,4 @@ var DataCollectionPanel = _react2.default.forwardRef(function DataCollectionPane
 
 
 exports.DataCollectionPanel = DataCollectionPanel;
-//# sourceMappingURL=chunk-HPI6PYR3.cjs.map
+//# sourceMappingURL=chunk-7ZTEMKOT.cjs.map
