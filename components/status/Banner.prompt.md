@@ -15,6 +15,7 @@
 - 패널 전체의 현재 gate/state를 짧게 알릴 때는 header 바로 아래에 `variant="embedded"`를 사용합니다. 정상·잠금처럼 설명이 없어도 이해되는 상태는 제목 한 줄로 유지하고, 오류 원인이나 복구 방법이 필요한 경우에만 본문을 추가합니다. 부모 표면 안에서 `style`로 border와 radius를 임의 덮어쓰지 않습니다.
 - 독립된 동적 알림에는 `standalone`, 떠 있는 일시 메시지에는 `Toast`, 본문에 계속 남는 절차·주의·맥락 설명에는 `Callout`을 사용합니다. 액션이나 닫기가 필요하다는 이유만으로 정적 설명을 Banner로 바꾸지 말고, 실제로 상태가 변하는지 먼저 판단합니다.
 - tone 아이콘은 공통 `Icon` registry의 `statusToneStyle` 글리프(`circle-info-fill`, `circle-check-fill`, `triangle-exclamation-fill`, `circle-close-fill`)를 사용합니다. severity 글리프를 인라인 SVG로 새로 그리지 않습니다 — 같은 상태는 Callout·ValidationSummary와 같은 모양으로 표시되어야 합니다.
+- **icon** — 기본은 tone 글리프입니다. 상태가 아니라 사건 종류를 알려야 하는 띠(화재·쓰러짐 긴급 알림 등)만 `icon`에 `Icon` 노드를 넘깁니다. 색은 tone 전경색, 자리는 20px로 tone 글리프와 같게 유지하며, `Toast`·`Snackbar`의 `icon`과 같은 이름입니다. tone 글리프 자체를 바꾸려고 쓰지 않습니다(같은 상태는 Callout·ValidationSummary와 같은 모양이어야 합니다).
 - 닫기 액션도 공통 `Icon name="close"`를 사용하며 `closeLabel`이 버튼의 접근 가능한 이름을 제공합니다.
 - 타입 스케일 정합: 제목 14.5px → `--body2-size`(15px), 본문 13.5px → `--label1-size`(14px)로 스냅했습니다. Toast 메시지(body2)·Snackbar 메시지(label1)와 같은 단계로 정렬됩니다.
 - 상태색은 `statusToneStyle`을 통해 `--color-semantic-status-*` 계층을 직접 소비합니다. 과거의 `--component-banner-*` 별칭 토큰은 값 없는 순수 참조여서 제거되었습니다(디자인 시스템이 상류이므로 소비자는 시맨틱 status 토큰을 채택합니다). 재도입 참조는 `check:colors` 가드가 차단합니다.

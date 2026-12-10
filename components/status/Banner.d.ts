@@ -20,6 +20,11 @@ export interface BannerProps extends Omit<React.HTMLAttributes<HTMLDivElement>, 
   onClose?: () => void;
   /** 닫기 버튼의 접근성 레이블. @default "닫기" */
   closeLabel?: string;
+  /**
+   * tone 글리프 대신 둘 아이콘(예: `<Icon name="fire-fill" size={20} />`). 색은 tone 전경색, 자리는 20px로 tone 글리프와 같다.
+   * 상태 종류가 아니라 사건 종류(화재, 쓰러짐)를 알려야 할 때만 쓴다. Toast·Snackbar의 `icon`과 같은 이름이다.
+   */
+  icon?: React.ReactNode;
 }
 
 /** 인라인 공지 바 — 독립형 또는 부모 표면에 결합된 틴트 상태 띠. */

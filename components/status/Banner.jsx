@@ -37,7 +37,7 @@ function variantStyle(variant, palette) {
  * optional trailing action / close. Calm and borderless. For a floating
  * transient message use Toast.
  */
-export function Banner({ tone = 'signal', variant = 'standalone', title, children, action, onClose, closeLabel = '닫기', className, style, ...rest }) {
+export function Banner({ tone = 'signal', variant = 'standalone', title, children, action, onClose, closeLabel = '닫기', icon, className, style, ...rest }) {
   const normalizedTone = normalizeStatusTone(tone);
   const t = statusToneStyle(normalizedTone);
   const urgent = normalizedTone === 'negative';
@@ -61,7 +61,12 @@ export function Banner({ tone = 'signal', variant = 'standalone', title, childre
       {...rest}
     >
       <style>{BANNER_STYLES}</style>
-      <Icon data-slot="icon" className="lk-banner__icon" name={t.icon} size={20} color={t.foreground} aria-hidden="true" style={{ flexShrink: 0, marginTop: 'var(--space-0-5)' }} />
+      {icon != null ? (
+        // 제품이 알림 종류(화재 등)에 맞는 글리프를 줄 때도 tone 색과 20px 자리, 위 여백은 그대로 둔다.
+        <span data-slot="icon" className="lk-banner__icon" aria-hidden="true" style={{ flexShrink: 0, display: 'inline-flex', width: 20, height: 20, alignItems: 'center', justifyContent: 'center', marginTop: 'var(--space-0-5)', color: t.foreground }}>{icon}</span>
+      ) : (
+        <Icon data-slot="icon" className="lk-banner__icon" name={t.icon} size={20} color={t.foreground} aria-hidden="true" style={{ flexShrink: 0, marginTop: 'var(--space-0-5)' }} />
+      )}
       <div
         data-slot="content"
         className="lk-banner__content"
