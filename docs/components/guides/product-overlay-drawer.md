@@ -193,9 +193,9 @@ const firstFilterRef = useRef(null);
 - `--font-sans`
 - `--fw-bold`
 - `--fw-extra`
+- `--fw-medium`
 - `--headline1-size`
 - `--label1-line`
-- `--label1-reading-line`
 - `--label1-size`
 - `--label1-spacing`
 - `--shadow-xl`
