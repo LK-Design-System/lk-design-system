@@ -994,7 +994,7 @@
         }
       },
       "path": "visual-artifacts/expression-profile/navigation-overlay--default--light--normal.png",
-      "sha256": "8ed5efc5fa4fffc7a5f40b1c1805330e3d958d67334e74b1f746694a15d813df"
+      "sha256": "065cf910d9624b0bf9cc7d9c59046747af881cee947585fcfeb2ee445a652532"
     },
     {
       "name": "navigation-overlay--ops--light--normal",
@@ -1058,7 +1058,7 @@
         }
       },
       "path": "visual-artifacts/expression-profile/navigation-overlay--default--light--320.png",
-      "sha256": "e9524aa2b3f480186a84bba247cf058757803ca5c43f95a19eb647025082e983"
+      "sha256": "5960901df3466f79aff15ea4ab6068329000db9997d26772072f1e62bbdd60a2"
     },
     {
       "name": "navigation-overlay--ops--light--320",
@@ -1122,7 +1122,7 @@
         }
       },
       "path": "visual-artifacts/expression-profile/navigation-overlay--default--dark--normal.png",
-      "sha256": "973159bf6fe8b7ab7efa48e970ebf30cf2190c9875f3c077516598895fb7a328"
+      "sha256": "e217be987930e6f478168cb658ecbed87791771be792dbc1bf31fc09c748745f"
     },
     {
       "name": "navigation-overlay--ops--dark--normal",
@@ -1186,7 +1186,7 @@
         }
       },
       "path": "visual-artifacts/expression-profile/navigation-overlay--default--dark--320.png",
-      "sha256": "932904160b1456e2a806567eac891ee265da22e5afe72f3ef06bc825a56f378c"
+      "sha256": "e2025467afea35d744d462bbea89b6265aa6d8ae6f47e184d151c569fd929fd2"
     },
     {
       "name": "navigation-overlay--ops--dark--320",
@@ -1218,7 +1218,7 @@
         }
       },
       "path": "visual-artifacts/expression-profile/navigation-overlay--ops--dark--320.png",
-      "sha256": "858788bf75962a1cf8a7d5c8f073dfb35201be81372db693ed04a578476b2568"
+      "sha256": "91e936ca6937ca4e20ffba635b678505ddc11a93a57141382451c6c6c1d65405"
     }
   ]
 }
