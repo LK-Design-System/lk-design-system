@@ -72,15 +72,11 @@
 
 | Subject | Rule |
 | --- | --- |
-| 명시 규칙 1 | icon — 기본은 tone 글리프입니다. 상태가 아니라 사건 종류를 알려야 하는 띠(화재·쓰러짐 긴급 알림 등)만 icon에 Icon 노드를 넘깁니다. 색은 tone 전경색, 자리는 20px로 tone 글리프와 같게 유지하며, Toast·Snackbar의 icon과 같은 이름입니다. tone 글리프 자체를 바꾸려고 쓰지 않습니다(같은 상태는 Callout·ValidationSummary와 같은 모양이어야 합니다). |
-| 명시 규칙 2 | 타입 스케일 정합: 제목 14.5px → --body2-size(15px), 본문 13.5px → --label1-size(14px)로 스냅했습니다. Toast 메시지(body2)·Snackbar 메시지(label1)와 같은 단계로 정렬됩니다. |
-| 명시 규칙 3 | Fluent 2 MessageBar의 card-level 배치 원칙을 따라 패널 상태 Banner는 header 바로 아래, 제어 본문보다 먼저 읽히게 합니다. 상태·설명·액션의 순서도 DOM 순서와 일치시킵니다. |
+| 명시 규칙 1 | 좁은 폭(400px 이하)에서는 메시지 영역을 유연하게 줄이고, 본문(children)이 있을 때만 action을 본문 아래로 줄바꿈해 가로 overflow를 만들지 않습니다. 제목 한 줄 띠는 action을 옆에 두어 한 줄을 지키며, 제목이 넘칠 때는 제품이 제목을 말줄임합니다. 닫기 버튼은 우측 상단의 trailing control로 유지합니다. |
+| 명시 규칙 2 | icon — 기본은 tone 글리프입니다. 상태가 아니라 사건 종류를 알려야 하는 띠(화재·쓰러짐 긴급 알림 등)만 icon에 Icon 노드를 넘깁니다. 색은 tone 전경색, 자리는 20px로 tone 글리프와 같게 유지하며, Toast·Snackbar의 icon과 같은 이름입니다. tone 글리프 자체를 바꾸려고 쓰지 않습니다(같은 상태는 Callout·ValidationSummary와 같은 모양이어야 합니다). |
+| 명시 규칙 3 | 타입 스케일 정합: 제목 14.5px → --body2-size(15px), 본문 13.5px → --label1-size(14px)로 스냅했습니다. Toast 메시지(body2)·Snackbar 메시지(label1)와 같은 단계로 정렬됩니다. |
+| 명시 규칙 4 | Fluent 2 MessageBar의 card-level 배치 원칙을 따라 패널 상태 Banner는 header 바로 아래, 제어 본문보다 먼저 읽히게 합니다. 상태·설명·액션의 순서도 DOM 순서와 일치시킵니다. |
 | --body1-line | {"fontSize":"16px","lineHeight":"24px","letterSpacing":"0.0057em"} |
-| --body1-size | {"fontSize":"16px","lineHeight":"24px","letterSpacing":"0.0057em"} |
-
-## Responsive
-
-- 좁은 폭에서는 메시지 영역을 유연하게 줄이고 action을 본문 아래로 줄바꿈해 가로 overflow를 만들지 않습니다. 닫기 버튼은 우측 상단의 trailing control로 유지합니다.
 
 ## Content and writing
 
