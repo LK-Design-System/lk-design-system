@@ -282,7 +282,7 @@ var DataToolbar = _react2.default.forwardRef(function DataToolbar2({
             density: "compact",
             width: 420,
             style: { width: "min(420px, 100vw)", maxWidth: "100vw" },
-            bodyStyle: { padding: "var(--space-5)" },
+            bodyStyle: { scrollbarGutter: "auto" },
             footer: /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkL6VI7H4Qcjs.Button, { type: "button", full: true, onClick: () => setFilterPanelOpen(false), children: filterCloseLabel }),
             children: /* @__PURE__ */ _jsxruntime.jsx.call(void 0, "div", { "data-slot": "filterPanel", className: _chunkGWMGPLNWcjs.partClassName.call(void 0, classNames, "filterPanel", "lk-data-toolbar__filter-panel-content") || void 0, "data-data-toolbar-filter-size": size, style: _chunkGWMGPLNWcjs.partStyle.call(void 0, styles, "filterPanel"), children: resolvedFilters })
           }
@@ -295,4 +295,4 @@ var DataToolbar = _react2.default.forwardRef(function DataToolbar2({
 
 
 exports.DataToolbar = DataToolbar;
-//# sourceMappingURL=chunk-UZGLT6Z5.cjs.map
+//# sourceMappingURL=chunk-MIEQFIIS.cjs.map

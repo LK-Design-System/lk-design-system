@@ -282,8 +282,8 @@
         "height": 860
       },
       "reducedMotion": "no-preference",
-      "bytes": 65966,
-      "sha256": "a2c67e1a2e2ff2aa7e7ae0c4c7233a6a7f38c97b81ab4e74cb162b09ea36b85c"
+      "bytes": 65848,
+      "sha256": "95dda537ddb98cbc6792516515a3f8c497b524aa6bcc5dc2e0d4688d5aabfb46"
     },
     {
       "name": "wds-tooltip-patterns",
