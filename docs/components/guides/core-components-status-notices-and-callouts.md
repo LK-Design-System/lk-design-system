@@ -120,6 +120,7 @@
 
 - `--body1-line`
 - `--body1-size`
+- `--body2-reading-line`
 - `--body2-size`
 - `--color-semantic-brand-on-surface`
 - `--color-semantic-brand-on-surface-border`

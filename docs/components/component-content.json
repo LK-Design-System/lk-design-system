@@ -32605,6 +32605,7 @@
         "--space-0-5",
         "--space-2",
         "--body2-size",
+        "--body2-reading-line",
         "--fw-bold",
         "--color-semantic-label-normal",
         "--label1-size",
@@ -52882,6 +52883,7 @@
       "tokens": [
         "--body1-line",
         "--body1-size",
+        "--body2-reading-line",
         "--body2-size",
         "--color-semantic-brand-on-surface",
         "--color-semantic-brand-on-surface-border",

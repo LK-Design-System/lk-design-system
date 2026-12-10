@@ -9,7 +9,7 @@
   },
   "source": {
     "componentRegistry": "docs/components/component-content.json",
-    "componentRegistryFingerprint": "6053f28bf4722bba63e4b07f99f7a007239350a22a194b4e16c84151355ac32e",
+    "componentRegistryFingerprint": "1292d87363d98fd1bf4340a1131aee804c78801a1bdffc58b14794dc0a130819",
     "expressionProfileContract": "docs/references/architecture/EXPRESSION_PROFILE_CONTRACT.json",
     "expressionProfileContractFingerprint": "88c3fd6a5eb8fb61896af87aa266ab3bf93cae9195c7b6eefd911d566c0a1b5c"
   },
