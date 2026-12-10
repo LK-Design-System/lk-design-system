@@ -1,7 +1,7 @@
 "use client";
 import {
   Drawer
-} from "./chunk-FIHKJKOU.js";
+} from "./chunk-RHM634BL.js";
 import {
   Icon
 } from "./chunk-SCAFBDKP.js";
@@ -125,4 +125,4 @@ function PrimaryDetail({
 export {
   PrimaryDetail
 };
-//# sourceMappingURL=chunk-SBLAP6DD.js.map
+//# sourceMappingURL=chunk-AST4KTTM.js.map

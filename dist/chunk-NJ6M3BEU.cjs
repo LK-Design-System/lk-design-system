@@ -218,9 +218,9 @@ function Drawer({
             "data-header-size": resolvedHeaderSize,
             children: [
               (title != null || subtitle != null || headerActions != null || onClose) && /* @__PURE__ */ _jsxruntime.jsxs.call(void 0, "div", { style: { display: "flex", alignItems: "center", justifyContent: "space-between", gap: "var(--space-4)", padding: headerPadding, borderBottom: `1px solid ${tones.divider}`, ...headerStyle }, children: [
-                /* @__PURE__ */ _jsxruntime.jsxs.call(void 0, "div", { style: { flex: 1, minWidth: 0, display: "grid", gap: "var(--space-1)" }, children: [
-                  title != null && /* @__PURE__ */ _jsxruntime.jsx.call(void 0, "div", { id: titleId, style: { fontSize: "var(--headline1-size)", fontWeight: "var(--fw-extra)", letterSpacing: 0, color: tones.title, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }, children: title }),
-                  subtitle != null && /* @__PURE__ */ _jsxruntime.jsx.call(void 0, "div", { id: subtitleId, style: { color: tones.body, fontSize: "var(--label1-size)", lineHeight: "var(--label1-reading-line)", overflowWrap: "anywhere" }, children: subtitle })
+                /* @__PURE__ */ _jsxruntime.jsxs.call(void 0, "div", { style: { flex: 1, minWidth: 0, display: "flex", alignItems: "baseline", gap: "var(--space-2)" }, children: [
+                  title != null && /* @__PURE__ */ _jsxruntime.jsx.call(void 0, "div", { id: titleId, style: { flex: "0 1 auto", minWidth: 0, fontSize: "var(--headline1-size)", fontWeight: "var(--fw-extra)", letterSpacing: 0, color: tones.title, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }, children: title }),
+                  subtitle != null && /* @__PURE__ */ _jsxruntime.jsx.call(void 0, "div", { id: subtitleId, style: { flex: "0 100 auto", minWidth: 0, color: "var(--color-semantic-label-alternative)", fontSize: "var(--label1-size)", fontWeight: "var(--fw-medium, 500)", lineHeight: "var(--label1-line)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }, children: subtitle })
                 ] }),
                 headerActions != null && /* @__PURE__ */ _jsxruntime.jsx.call(void 0, "div", { style: { display: "flex", alignItems: "center", gap: "var(--space-2)", flexShrink: 0, color: tones.title, "--viewer-foreground": tones.title }, children: headerActions }),
                 onClose && /* @__PURE__ */ _jsxruntime.jsx.call(void 0,
@@ -290,4 +290,4 @@ function DrawerSection({
 
 
 exports.Drawer = Drawer; exports.DrawerSection = DrawerSection;
-//# sourceMappingURL=chunk-N57Z34GA.cjs.map
+//# sourceMappingURL=chunk-NJ6M3BEU.cjs.map

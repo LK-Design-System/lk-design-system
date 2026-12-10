@@ -1,9 +1,9 @@
 "use strict";Object.defineProperty(exports, "__esModule", {value: true});"use client";
 
 
-var _chunkEADK2VSKcjs = require('../../chunk-EADK2VSK.cjs');
-require('../../chunk-MIEQFIIS.cjs');
-require('../../chunk-N57Z34GA.cjs');
+var _chunk4G2SVJHYcjs = require('../../chunk-4G2SVJHY.cjs');
+require('../../chunk-PZJKWUS7.cjs');
+require('../../chunk-NJ6M3BEU.cjs');
 require('../../chunk-JRU7C2LI.cjs');
 require('../../chunk-UOICDAOO.cjs');
 require('../../chunk-FPM35YTZ.cjs');
@@ -23,5 +23,5 @@ require('../../chunk-V2N47AGD.cjs');
 require('../../chunk-SNHGXUVK.cjs');
 
 
-exports.DataCollectionPanel = _chunkEADK2VSKcjs.DataCollectionPanel;
+exports.DataCollectionPanel = _chunk4G2SVJHYcjs.DataCollectionPanel;
 //# sourceMappingURL=DataCollectionPanel.cjs.map
