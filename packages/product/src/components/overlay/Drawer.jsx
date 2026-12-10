@@ -239,9 +239,10 @@ export function Drawer({
           >
             {(title != null || subtitle != null || headerActions != null || onClose) && (
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 'var(--space-4)', padding: headerPadding, borderBottom: `1px solid ${tones.divider}`, ...headerStyle }}>
-                <div style={{ flex: 1, minWidth: 0, display: 'grid', gap: 'var(--space-1)' }}>
-                  {title != null && <div id={titleId} style={{ fontSize: 'var(--headline1-size)', fontWeight: 'var(--fw-extra)', letterSpacing: 0, color: tones.title, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{title}</div>}
-                  {subtitle != null && <div id={subtitleId} style={{ color: tones.body, fontSize: 'var(--label1-size)', lineHeight: 'var(--label1-reading-line)', overflowWrap: 'anywhere' }}>{subtitle}</div>}
+                {/* 부제목은 제목 옆에 작고 옅게 둔다(화면 제목과 같은 위계). 좁으면 부제목부터 말줄임으로 줄어든다. */}
+                <div style={{ flex: 1, minWidth: 0, display: 'flex', alignItems: 'baseline', gap: 'var(--space-2)' }}>
+                  {title != null && <div id={titleId} style={{ flex: '0 1 auto', minWidth: 0, fontSize: 'var(--headline1-size)', fontWeight: 'var(--fw-extra)', letterSpacing: 0, color: tones.title, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{title}</div>}
+                  {subtitle != null && <div id={subtitleId} style={{ flex: '0 100 auto', minWidth: 0, color: 'var(--color-semantic-label-alternative)', fontSize: 'var(--label1-size)', fontWeight: 'var(--fw-medium, 500)', lineHeight: 'var(--label1-line)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{subtitle}</div>}
                 </div>
                 {headerActions != null && <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-2)', flexShrink: 0, color: tones.title, '--viewer-foreground': tones.title }}>{headerActions}</div>}
                 {onClose && (

@@ -2,6 +2,12 @@
 
 All notable package-facing changes are recorded here. The package follows semantic versioning once external publication is enabled; while `private: true` remains in effect, each release candidate must still maintain the current-version section.
 
+## 0.4.23 - 2026-12-10
+
+Paired Robotics release: `0.1.0-rc.53` (unchanged).
+
+- `Drawer` 부제목을 제목 아래 줄이 아니라 제목 옆에 둡니다. 옅은 색(`--color-semantic-label-alternative`)·중간 굵기로 보이고, 폭이 모자라면 부제목부터 말줄임됩니다. 제품 화면 제목 옆 말과 같은 위계입니다.
+
 ## 0.4.22 - 2026-12-10
 
 Paired Robotics release: `0.1.0-rc.53` (unchanged).
