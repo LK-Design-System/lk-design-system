@@ -2,6 +2,12 @@
 
 All notable package-facing changes are recorded here. The package follows semantic versioning once external publication is enabled; while `private: true` remains in effect, each release candidate must still maintain the current-version section.
 
+## 0.4.24 - 2026-12-10
+
+Paired Robotics release: `0.1.0-rc.53` (unchanged).
+
+- `Banner`에 `icon`을 추가했습니다. tone 글리프 대신 사건 종류(화재·쓰러짐 등)를 알리는 아이콘을 둘 수 있고, 색은 tone 전경색, 자리는 20px로 tone 글리프와 같습니다. 전에는 negative 띠가 늘 원 안의 ✕를 써서, 닫을 수 없는 긴급 알림 띠에서 닫기 버튼처럼 보였습니다. `Toast`·`Snackbar`의 `icon`과 같은 이름이고, 주지 않으면 지금과 같습니다.
+
 ## 0.4.23 - 2026-12-10
 
 Paired Robotics release: `0.1.0-rc.53` (unchanged).
