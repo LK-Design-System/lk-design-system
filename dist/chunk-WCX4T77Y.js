@@ -35,7 +35,7 @@ function variantStyle(variant, palette) {
     borderRadius: "var(--radius-lg)"
   };
 }
-function Banner({ tone = "signal", variant = "standalone", title, children, action, onClose, closeLabel = "\uB2EB\uAE30", className, style, ...rest }) {
+function Banner({ tone = "signal", variant = "standalone", title, children, action, onClose, closeLabel = "\uB2EB\uAE30", icon, className, style, ...rest }) {
   const normalizedTone = normalizeStatusTone(tone);
   const t = statusToneStyle(normalizedTone);
   const urgent = normalizedTone === "negative";
@@ -65,7 +65,10 @@ function Banner({ tone = "signal", variant = "standalone", title, children, acti
       ...rest,
       children: [
         /* @__PURE__ */ jsx("style", { children: BANNER_STYLES }),
-        /* @__PURE__ */ jsx(Icon, { "data-slot": "icon", className: "lk-banner__icon", name: t.icon, size: 20, color: t.foreground, "aria-hidden": "true", style: { flexShrink: 0, marginTop: "var(--space-0-5)" } }),
+        icon != null ? (
+          // 제품이 알림 종류(화재 등)에 맞는 글리프를 줄 때도 tone 색과 20px 자리, 위 여백은 그대로 둔다.
+          /* @__PURE__ */ jsx("span", { "data-slot": "icon", className: "lk-banner__icon", "aria-hidden": "true", style: { flexShrink: 0, display: "inline-flex", width: 20, height: 20, alignItems: "center", justifyContent: "center", marginTop: "var(--space-0-5)", color: t.foreground }, children: icon })
+        ) : /* @__PURE__ */ jsx(Icon, { "data-slot": "icon", className: "lk-banner__icon", name: t.icon, size: 20, color: t.foreground, "aria-hidden": "true", style: { flexShrink: 0, marginTop: "var(--space-0-5)" } }),
         /* @__PURE__ */ jsxs(
           "div",
           {
@@ -105,4 +108,4 @@ function Banner({ tone = "signal", variant = "standalone", title, children, acti
 export {
   Banner
 };
-//# sourceMappingURL=chunk-OZNPSIL5.js.map
+//# sourceMappingURL=chunk-WCX4T77Y.js.map

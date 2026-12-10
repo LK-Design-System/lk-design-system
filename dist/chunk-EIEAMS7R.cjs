@@ -35,7 +35,7 @@ function variantStyle(variant, palette) {
     borderRadius: "var(--radius-lg)"
   };
 }
-function Banner({ tone = "signal", variant = "standalone", title, children, action, onClose, closeLabel = "\uB2EB\uAE30", className, style, ...rest }) {
+function Banner({ tone = "signal", variant = "standalone", title, children, action, onClose, closeLabel = "\uB2EB\uAE30", icon, className, style, ...rest }) {
   const normalizedTone = _chunkMBKOVB2Kcjs.normalizeStatusTone.call(void 0, tone);
   const t = _chunkMBKOVB2Kcjs.statusToneStyle.call(void 0, normalizedTone);
   const urgent = normalizedTone === "negative";
@@ -65,7 +65,10 @@ function Banner({ tone = "signal", variant = "standalone", title, children, acti
       ...rest,
       children: [
         /* @__PURE__ */ _jsxruntime.jsx.call(void 0, "style", { children: BANNER_STYLES }),
-        /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkV2N47AGDcjs.Icon, { "data-slot": "icon", className: "lk-banner__icon", name: t.icon, size: 20, color: t.foreground, "aria-hidden": "true", style: { flexShrink: 0, marginTop: "var(--space-0-5)" } }),
+        icon != null ? (
+          // 제품이 알림 종류(화재 등)에 맞는 글리프를 줄 때도 tone 색과 20px 자리, 위 여백은 그대로 둔다.
+          /* @__PURE__ */ _jsxruntime.jsx.call(void 0, "span", { "data-slot": "icon", className: "lk-banner__icon", "aria-hidden": "true", style: { flexShrink: 0, display: "inline-flex", width: 20, height: 20, alignItems: "center", justifyContent: "center", marginTop: "var(--space-0-5)", color: t.foreground }, children: icon })
+        ) : /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkV2N47AGDcjs.Icon, { "data-slot": "icon", className: "lk-banner__icon", name: t.icon, size: 20, color: t.foreground, "aria-hidden": "true", style: { flexShrink: 0, marginTop: "var(--space-0-5)" } }),
         /* @__PURE__ */ _jsxruntime.jsxs.call(void 0,
           "div",
           {
@@ -105,4 +108,4 @@ function Banner({ tone = "signal", variant = "standalone", title, children, acti
 
 
 exports.Banner = Banner;
-//# sourceMappingURL=chunk-QAN2FA7V.cjs.map
+//# sourceMappingURL=chunk-EIEAMS7R.cjs.map

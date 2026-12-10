@@ -1,10 +1,10 @@
 "use strict";Object.defineProperty(exports, "__esModule", {value: true});"use client";
 
 
-var _chunkCHXRAMMScjs = require('../../chunk-CHXRAMMS.cjs');
+var _chunkRBKKHQIYcjs = require('../../chunk-RBKKHQIY.cjs');
 require('../../chunk-TAUPYJRF.cjs');
-require('../../chunk-JRU7C2LI.cjs');
-require('../../chunk-QAN2FA7V.cjs');
+require('../../chunk-UBWNKTJC.cjs');
+require('../../chunk-EIEAMS7R.cjs');
 require('../../chunk-EJUEMSN7.cjs');
 require('../../chunk-MBKOVB2K.cjs');
 require('../../chunk-CRYFD2LA.cjs');
@@ -23,5 +23,5 @@ require('../../chunk-V2N47AGD.cjs');
 require('../../chunk-SNHGXUVK.cjs');
 
 
-exports.ConversationList = _chunkCHXRAMMScjs.ConversationList;
+exports.ConversationList = _chunkRBKKHQIYcjs.ConversationList;
 //# sourceMappingURL=ConversationList.cjs.map

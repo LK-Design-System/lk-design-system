@@ -4,7 +4,7 @@
 var _chunkTAUPYJRFcjs = require('./chunk-TAUPYJRF.cjs');
 
 
-var _chunkJRU7C2LIcjs = require('./chunk-JRU7C2LI.cjs');
+var _chunkUBWNKTJCcjs = require('./chunk-UBWNKTJC.cjs');
 
 
 var _chunkCRYFD2LAcjs = require('./chunk-CRYFD2LA.cjs');
@@ -87,7 +87,7 @@ function ConversationList({
     body = /* @__PURE__ */ _jsxruntime.jsx.call(void 0, "div", { "data-slot": "loading", "aria-busy": "true", style: { display: "grid", gap: "var(--space-2)", padding: "var(--space-2) var(--space-3)" }, children: [0, 1, 2, 3].map((index) => /* @__PURE__ */ _jsxruntime.jsx.call(void 0, _chunkXLRNY734cjs.Skeleton, { variant: "text", length: index % 2 ? "75%" : "100%" }, index)) });
   } else if (error != null && itemCount === 0) {
     body = /* @__PURE__ */ _jsxruntime.jsx.call(void 0,
-      _chunkJRU7C2LIcjs.ResourceState,
+      _chunkUBWNKTJCcjs.ResourceState,
       {
         "data-slot": "error",
         state: "error",
@@ -159,4 +159,4 @@ function ConversationList({
 
 
 exports.ConversationList = ConversationList;
-//# sourceMappingURL=chunk-CHXRAMMS.cjs.map
+//# sourceMappingURL=chunk-RBKKHQIY.cjs.map
